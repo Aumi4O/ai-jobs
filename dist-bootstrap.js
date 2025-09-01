@@ -1,2 +1,12 @@
 import 'dotenv/config';
-import('./src/main').catch((e)=>{console.error(e);process.exit(1);});
+(async ()=>{
+  try{
+    const mod = await import('./dist/main.js');
+    if (typeof mod.main === 'function') {
+      await mod.main();
+    }
+  }catch(e){
+    console.error(e);
+    process.exit(1);
+  }
+})();
