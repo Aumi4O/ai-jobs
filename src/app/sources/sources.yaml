@@ -1,0 +1,25 @@
+email_targets:
+  - name: 'KALTBLUT Magazine'
+    kind: 'editorial'
+    submit:
+      mode: 'email'
+      to: ['mschlutt@kaltblut-magazine.com','marcus@kaltblut-magazine.com']
+      proof_url: 'https://www.kaltblut-magazine.com/submissions/'
+      requirements:
+        - 'Full editorial story with credits'
+        - 'Hi-res images via link'
+        - 'No WeTransfer—use Dropbox/Drive'
+    tags: ['fashion','editorial','photography']
+  - name: 'Schön! Magazine'
+    kind: 'editorial'
+    submit:
+      mode: 'email'
+      to: ['submissions@schonmagazine.com']
+      proof_url: 'https://schonmagazine.com/about/'
+    tags: ['fashion','editorial','beauty']
+portals:
+  - name: 'PhotoVogue (Picter)'
+    submit:
+      mode: 'portal'
+      url: 'https://site.picter.com/discover'
+    tags: ['fashion','photo','portrait']

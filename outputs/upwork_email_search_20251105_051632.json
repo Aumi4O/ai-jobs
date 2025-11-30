@@ -1,0 +1,7905 @@
+{
+  "mailbox": "INBOX",
+  "since": "04-Nov-2025",
+  "results": [
+    {
+      "uid": "5628",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Image and Video Creation Specialist",
+      "date": "Mon, 03 Nov 2025 22:25:48 +0000",
+      "score": 42,
+      "tags": {
+        "ai": [
+          "ai image",
+          "image generation",
+          "midjourney"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "134000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5861",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Full-Time AI Video Creator",
+      "date": "Tue, 04 Nov 2025 20:38:08 +0000",
+      "score": 42,
+      "tags": {
+        "ai": [
+          "midjourney",
+          "ai video",
+          "runway"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "343000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5830",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Designer (Advertising)",
+      "date": "Tue, 04 Nov 2025 18:51:59 +0000",
+      "score": 41,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "sla",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "62000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5859",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation with Realistic Gestures",
+      "date": "Tue, 04 Nov 2025 20:33:32 +0000",
+      "score": 41,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "interview",
+          "proposal"
+        ],
+        "budget": [
+          "191000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5633",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation Specialist — Long-Term Role (Avatars, Real Estate, and Character Animation)",
+      "date": "Mon, 03 Nov 2025 22:48:05 +0000",
+      "score": 40,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "77000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5637",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Generation Specialist Needed for High-Impact Content",
+      "date": "Mon, 03 Nov 2025 23:11:58 +0000",
+      "score": 40,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "173000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5796",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 🎥 AI Video Creator (ElevenLabs, Heygen, Sora 2, Runway, or Similar)",
+      "date": "Tue, 04 Nov 2025 16:21:04 +0000",
+      "score": 40,
+      "tags": {
+        "ai": [
+          "ai video",
+          "runway"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "62000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5889",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Graphic Designer for AI Image Manipulation",
+      "date": "Tue, 04 Nov 2025 23:09:40 +0000",
+      "score": 40,
+      "tags": {
+        "ai": [
+          "ai image",
+          "image generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "136000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5919",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation Specialist Needed",
+      "date": "Wed, 05 Nov 2025 03:15:59 +0000",
+      "score": 40,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "52000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5626",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: LTX AI Video Creator",
+      "date": "Mon, 03 Nov 2025 22:09:23 +0000",
+      "score": 38,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "51000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5645",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Template Editor Needed for Project",
+      "date": "Tue, 04 Nov 2025 00:04:32 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "168000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5652",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photo Editor for Maternity Shoot",
+      "date": "Tue, 04 Nov 2025 01:06:56 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "98000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5654",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Content Creator",
+      "date": "Tue, 04 Nov 2025 01:11:30 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "53000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5673",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed To Source & Edit Creatives For Dropshipping Brand",
+      "date": "Tue, 04 Nov 2025 04:13:44 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "116000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5701",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Video Editor & Creative Strategist for Digital Marketing",
+      "date": "Tue, 04 Nov 2025 08:32:08 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "452000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5715",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Reels & TikTok Video Creator for AI App",
+      "date": "Tue, 04 Nov 2025 10:10:17 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "123000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5718",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Kpop Style AI Animated Music Videos",
+      "date": "Tue, 04 Nov 2025 10:27:06 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "54000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5722",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Meta Ads",
+      "date": "Tue, 04 Nov 2025 10:42:47 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "500000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5735",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Image Editing and Shopify Product Update Specialist",
+      "date": "Tue, 04 Nov 2025 11:46:25 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "61000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5758",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Lyrical Videos Creation (AI Music Video + Video Editing skills)",
+      "date": "Tue, 04 Nov 2025 13:29:08 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "83000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5767",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Content Clipper & Social Media Poster (USA Audience Focus)",
+      "date": "Tue, 04 Nov 2025 14:18:12 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "323000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5770",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Need Help With A Prompt",
+      "date": "Tue, 04 Nov 2025 14:29:40 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "125000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5772",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for High-Performance Social Content",
+      "date": "Tue, 04 Nov 2025 14:36:26 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "143000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5791",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Tutorial Videos (LONG TERM WORK)",
+      "date": "Tue, 04 Nov 2025 16:05:25 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "277000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5797",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: WANTED: TikTok Video Creators",
+      "date": "Tue, 04 Nov 2025 16:31:27 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "314000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5803",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Short-Form Ads Creation",
+      "date": "Tue, 04 Nov 2025 17:01:46 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "56000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5804",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 60-Second Trade Show Product Video",
+      "date": "Tue, 04 Nov 2025 17:04:43 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "96000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5819",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Bite-Sized Software Demo Videos (with Intro/Outro\r\n Animations)",
+      "date": "Tue, 04 Nov 2025 18:02:31 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "113000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5828",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Character Creator Artist",
+      "date": "Tue, 04 Nov 2025 18:47:42 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "877000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5832",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Paid Social and Display Ad Graphic Designer for 2ULaundry",
+      "date": "Tue, 04 Nov 2025 18:56:53 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "96000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5840",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Social Media Video Editor",
+      "date": "Tue, 04 Nov 2025 19:26:15 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "691000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5850",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Generated Commercial Creator for Social Media Ads",
+      "date": "Tue, 04 Nov 2025 19:52:35 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "122000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5855",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Meta Testing",
+      "date": "Tue, 04 Nov 2025 20:20:34 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "108000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5858",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Video Editor for Video Enhancement and Repurposing",
+      "date": "Tue, 04 Nov 2025 20:27:42 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "122000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5867",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Hyperscaling Short Form Content (AI Experienced)",
+      "date": "Tue, 04 Nov 2025 21:10:27 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "55000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5872",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Meta Campaigns",
+      "date": "Tue, 04 Nov 2025 21:28:03 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "555000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5874",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Content Creator for Engaging Video",
+      "date": "Tue, 04 Nov 2025 21:40:04 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "75000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5895",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photoshop expert to help edit painting job site photos for ad\r\n campaign",
+      "date": "Tue, 04 Nov 2025 23:31:40 +0000",
+      "score": 36,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "89000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5664",
+      "from": "donotreply@upwork.com",
+      "subject": "Invitation to Interview for: Emotional Audio Data Project Voice Actor Needed – Danish",
+      "date": "Tue, 04 Nov 2025 03:14:14 +0000",
+      "score": 35,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "enterprise",
+          "po",
+          "budget",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "invitation",
+          "interview",
+          "offer",
+          "proposal"
+        ],
+        "budget": [
+          "125"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5672",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video",
+      "date": "Tue, 04 Nov 2025 04:01:16 +0000",
+      "score": 33,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "33000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5760",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Content Creator for Game Development",
+      "date": "Tue, 04 Nov 2025 13:48:30 +0000",
+      "score": 33,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "21000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5814",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Motion Graphic Designer for Brand Marketing Videos and Performance\r\n Marketing Graphics",
+      "date": "Tue, 04 Nov 2025 17:47:22 +0000",
+      "score": 32,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5632",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Bottle Shot Image Finder & Editor for Shopify Wine Marketplace",
+      "date": "Mon, 03 Nov 2025 22:47:32 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "36000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5635",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: TikTok and Instagram Content Creator",
+      "date": "Mon, 03 Nov 2025 22:56:16 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "31000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5636",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Excellent YouTube Video Editor",
+      "date": "Mon, 03 Nov 2025 23:10:27 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "40000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5649",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Seeking AI photo artist for high-end photo composites",
+      "date": "Tue, 04 Nov 2025 00:50:09 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "24000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5658",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editors required for Sports News Channel",
+      "date": "Tue, 04 Nov 2025 02:05:24 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "43000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5670",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor!",
+      "date": "Tue, 04 Nov 2025 03:54:11 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "35000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5681",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: YouTube Video Editor Needed (for an Influencer) - 24h test, but\r\n long-term potential",
+      "date": "Tue, 04 Nov 2025 05:11:42 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "46000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5684",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Animated 5-Second Outro Video for Social Media",
+      "date": "Tue, 04 Nov 2025 05:42:48 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "21000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5688",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Tue, 04 Nov 2025 06:42:28 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "23000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5689",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Tue, 04 Nov 2025 06:59:59 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "23000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5694",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Ad Materials Designer for Facebook and Google Ads",
+      "date": "Tue, 04 Nov 2025 07:56:43 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "26000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5702",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Generating realistic furniture animations from photos with IA",
+      "date": "Tue, 04 Nov 2025 08:32:53 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "34000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5733",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photo Editing: Replace PO Boxes in Image",
+      "date": "Tue, 04 Nov 2025 11:45:04 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "42000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5749",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Very small photo editing job",
+      "date": "Tue, 04 Nov 2025 12:48:35 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "40000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5766",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Skilled Video Editor for Ecommerce Advertisements",
+      "date": "Tue, 04 Nov 2025 14:16:46 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "21000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5769",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Futuristic Brand Overview Video Creator",
+      "date": "Tue, 04 Nov 2025 14:29:09 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "37000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5788",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI UGC image/video specialist (Skincare Brand)",
+      "date": "Tue, 04 Nov 2025 15:49:50 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "30000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5801",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Animation Pro for jetter.video",
+      "date": "Tue, 04 Nov 2025 16:39:38 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5829",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short-form video editor",
+      "date": "Tue, 04 Nov 2025 18:51:15 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "23000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5844",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photoshop Expert for Lip Gloss Product Retouching",
+      "date": "Tue, 04 Nov 2025 19:31:33 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "23000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5848",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Model Agency for Product Photo & Video Shoot",
+      "date": "Tue, 04 Nov 2025 19:50:04 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "21000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5849",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Direct Response Video Editor for European E-commerce Brands\r\n (Full-Time)",
+      "date": "Tue, 04 Nov 2025 19:52:07 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "28000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5854",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Sora2 AI Ad and Scripting Specialist for Ecommerce Health Brand",
+      "date": "Tue, 04 Nov 2025 20:16:47 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "45000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5864",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short Form UGC Video Editor (TikTok, Reels, & Shorts)",
+      "date": "Tue, 04 Nov 2025 20:53:03 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "41000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5865",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed (For 2-Min Polished Promotional Video)",
+      "date": "Tue, 04 Nov 2025 20:58:13 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "23000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5868",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Photo Editor Needed for Product Visualization",
+      "date": "Tue, 04 Nov 2025 21:13:10 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "43000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5875",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for 911 Restoration Project",
+      "date": "Tue, 04 Nov 2025 21:42:06 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "41000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5877",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Video Editor for Short-Form Social Media Content",
+      "date": "Tue, 04 Nov 2025 21:53:55 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5882",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: B2B Video Editor (YouTube, Podcasts, Short-Form, Product\r\n Walkthroughs)",
+      "date": "Tue, 04 Nov 2025 22:28:36 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "44000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5925",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI YouTube Video Content Creator",
+      "date": "Wed, 05 Nov 2025 04:55:42 +0000",
+      "score": 31,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "33000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5640",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation and Editing for Meta and TikTok Ads",
+      "date": "Mon, 03 Nov 2025 23:23:10 +0000",
+      "score": 30,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "19000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5687",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creator for Cybersecurity in Manufacturing",
+      "date": "Tue, 04 Nov 2025 06:20:21 +0000",
+      "score": 30,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5703",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Web Development Project",
+      "date": "Tue, 04 Nov 2025 08:41:56 +0000",
+      "score": 30,
+      "tags": {
+        "ai": [
+          "generative ai"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "13000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5773",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Expert for Promotional Box Video",
+      "date": "Tue, 04 Nov 2025 14:39:14 +0000",
+      "score": 30,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5896",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Editor for Personal Brand (Reels, Talking Heads, YouTube)",
+      "date": "Tue, 04 Nov 2025 23:32:58 +0000",
+      "score": 30,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "12000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5753",
+      "from": "donotreply@upwork.com",
+      "subject": "Your contract has ended",
+      "date": "Tue, 04 Nov 2025 13:12:40 +0000",
+      "score": 29,
+      "tags": {
+        "ai": [
+          "ai image"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "interview",
+          "contract",
+          "proposal"
+        ],
+        "budget": [],
+        "role": [
+          "art direction"
+        ],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": true
+    },
+    {
+      "uid": "5624",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Viral High Quality Video Editor for TikTok Videos and IG Reels",
+      "date": "Mon, 03 Nov 2025 22:01:54 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "16000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5629",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 2D Animator Needed for Faceless Fitness YouTube Channel",
+      "date": "Mon, 03 Nov 2025 22:31:29 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5642",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: High-End Photo Retouching and Dog Face Swap",
+      "date": "Mon, 03 Nov 2025 23:43:40 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "14000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5646",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Ad Creator for Ecommerce Brand",
+      "date": "Tue, 04 Nov 2025 00:18:41 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "14000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5686",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photo retoucher for 35 product images (realistic edits, shoe\r\n color/logo adjustments)",
+      "date": "Tue, 04 Nov 2025 06:05:46 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "11000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5696",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Beauty Product Ad Creatives Designer Needed",
+      "date": "Tue, 04 Nov 2025 08:11:10 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "13000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5699",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor – High-Converting Ad Specialist (UGC + Paid Social)",
+      "date": "Tue, 04 Nov 2025 08:24:07 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5700",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Jewelry Retouching and Composition Service",
+      "date": "Tue, 04 Nov 2025 08:29:17 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "18000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5717",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: I am looking for an AI editor",
+      "date": "Tue, 04 Nov 2025 10:25:39 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "14000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5739",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: VSL Expert / Creative Strategist for Video Ads on Meta",
+      "date": "Tue, 04 Nov 2025 11:54:46 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5740",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Long-Form YouTube FAQ Series",
+      "date": "Tue, 04 Nov 2025 12:01:10 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5754",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Video Editor for Instagram Reels",
+      "date": "Tue, 04 Nov 2025 13:15:41 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "16000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5774",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Graphic Designer",
+      "date": "Tue, 04 Nov 2025 14:40:09 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5778",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: I have a pdf presentation done in Illustrator, and need it animated\r\n in After Effects",
+      "date": "Tue, 04 Nov 2025 15:06:08 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "17000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5784",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Celebrity PSA Video Creator Needed - Social Impact Campaign",
+      "date": "Tue, 04 Nov 2025 15:32:46 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "16000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5785",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Instagram Reel Ads",
+      "date": "Tue, 04 Nov 2025 15:33:30 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "13000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5800",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: LONG-TERM Video Editor Needed For History Niche YouTube Videos",
+      "date": "Tue, 04 Nov 2025 16:37:53 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "13000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5808",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: High Quality Video Editor for Paid Video Ads",
+      "date": "Tue, 04 Nov 2025 17:31:23 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5811",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editors for Short and Long Form Content",
+      "date": "Tue, 04 Nov 2025 17:39:28 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "18000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5813",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Create 15 Meta Ads (Static + Short Videos) for D2C Brand",
+      "date": "Tue, 04 Nov 2025 17:45:44 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "12000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5831",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for 45-Second Event Video",
+      "date": "Tue, 04 Nov 2025 18:52:01 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5835",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: M4L Shorts - Batch 7",
+      "date": "Tue, 04 Nov 2025 19:14:36 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5836",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Title sequence based on The Thing",
+      "date": "Tue, 04 Nov 2025 19:14:39 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "11000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5839",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Talented Image Editor Needed for Creative Projects",
+      "date": "Tue, 04 Nov 2025 19:21:35 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "12000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5869",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Looking For a Video Editor For Meta Ads",
+      "date": "Tue, 04 Nov 2025 21:19:21 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "11000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5880",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Video Creator for Meta and YouTube Ads",
+      "date": "Tue, 04 Nov 2025 22:27:19 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "14000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5886",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Veo3 Video Creator Urgently Needed",
+      "date": "Tue, 04 Nov 2025 22:55:53 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5890",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Video Editor with Experience in ElevenLabs, HeyGen, and Arcads",
+      "date": "Tue, 04 Nov 2025 23:15:46 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "18000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5894",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photoshop & AI Assistant – Clothing Image Prep Using Gemini",
+      "date": "Tue, 04 Nov 2025 23:30:09 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "13000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5897",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Sora AI Ad Creation Specialist",
+      "date": "Tue, 04 Nov 2025 23:49:32 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "14000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5909",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Social Media Editor for Weekly YouTube Video and Shorts + 2-3 short\r\n reels for FB/IG/LinkedIn",
+      "date": "Wed, 05 Nov 2025 00:59:09 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "12000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5922",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Meta Ads Creation",
+      "date": "Wed, 05 Nov 2025 04:38:00 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15000"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5923",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Creator (Recovery/Wellness Brand)",
+      "date": "Wed, 05 Nov 2025 04:44:51 +0000",
+      "score": 28,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "14000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5747",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Fast & Creative Reel Editor – Full-Time",
+      "date": "Tue, 04 Nov 2025 12:43:15 +0000",
+      "score": 27,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "1000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5713",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Job Interview Project",
+      "date": "Tue, 04 Nov 2025 09:59:44 +0000",
+      "score": 24,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "interview",
+          "proposal"
+        ],
+        "budget": [
+          "1200"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5634",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Realistic Sora 2 Video Generation",
+      "date": "Mon, 03 Nov 2025 22:52:34 +0000",
+      "score": 23,
+      "tags": {
+        "ai": [
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "2000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5752",
+      "from": "donotreply@upwork.com",
+      "subject": "Cameron L. gave feedback on your contract",
+      "date": "Tue, 04 Nov 2025 13:12:39 +0000",
+      "score": 23,
+      "tags": {
+        "ai": [
+          "ai image"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "contract"
+        ],
+        "budget": [],
+        "role": [
+          "art direction"
+        ],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": true
+    },
+    {
+      "uid": "5755",
+      "from": "\"Cameron L. via Upwork\"\r\n\t<room_39fb8947408509adc8e8eaa426a7b119@email.upwork.com>",
+      "subject": "Cameron L. sent you a message",
+      "date": "Tue, 04 Nov 2025 13:15:42 +0000 (UTC)",
+      "score": 23,
+      "tags": {
+        "ai": [
+          "ai image"
+        ],
+        "enterprise": [
+          "rfp",
+          "po"
+        ],
+        "upwork": [
+          "upwork",
+          "contract"
+        ],
+        "budget": [],
+        "role": [
+          "art direction"
+        ],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": true
+    },
+    {
+      "uid": "5775",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Realistic Sora 2 Video Generation",
+      "date": "Tue, 04 Nov 2025 14:48:20 +0000",
+      "score": 23,
+      "tags": {
+        "ai": [
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "2500"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5625",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short-Form Video Editor (Premiere Pro)",
+      "date": "Mon, 03 Nov 2025 22:08:17 +0000",
+      "score": 22,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5731",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Generated Videos on Leadership Goal Setting",
+      "date": "Tue, 04 Nov 2025 11:39:09 +0000",
+      "score": 22,
+      "tags": {
+        "ai": [
+          "midjourney",
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5799",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for 150+ Fat Loss Supplement Review Videos/Month",
+      "date": "Tue, 04 Nov 2025 16:32:53 +0000",
+      "score": 22,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "800"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5888",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short-Form Video Editor (IG Reels & YouTube Shorts) — Monthly Batch Cadence",
+      "date": "Tue, 04 Nov 2025 22:59:31 +0000",
+      "score": 22,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "350"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5631",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Expert Video Editor Needed for Social Media Ads",
+      "date": "Mon, 03 Nov 2025 22:39:13 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "1000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5657",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Hiring Expert YouTube Video Editor + ElevenLabs VO Specialist ($3,000\r\n + Bonuses)",
+      "date": "Tue, 04 Nov 2025 01:55:33 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "3000"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5663",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: eta Ad Creative Designer for Islamic Education Brand (Full-Time\r\n Opportunity)",
+      "date": "Tue, 04 Nov 2025 03:07:56 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "sla",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "600"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5692",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Fashion creative designer/strategist",
+      "date": "Tue, 04 Nov 2025 07:22:45 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "msa",
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "585"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5719",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Full time Meta Ads Editor - E-Commerce (UGC&VSL)",
+      "date": "Tue, 04 Nov 2025 10:30:34 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "1500"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5759",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: SaaS AI product - Video Explainer Ad",
+      "date": "Tue, 04 Nov 2025 13:42:36 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "2200"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5798",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Content Engine – Viral Awareness Videos for BetSave (iGaming Cashback Platform)",
+      "date": "Tue, 04 Nov 2025 16:31:58 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "1500"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5904",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Skilled Social Media Video Creator for 5-Videos",
+      "date": "Wed, 05 Nov 2025 00:45:37 +0000",
+      "score": 21,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal",
+          "nda"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "935"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5638",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creator for Premium Lifestyle Brand",
+      "date": "Mon, 03 Nov 2025 23:15:53 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai video",
+          "runway"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "326"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5678",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Avatar Animator and Video Generation Expert",
+      "date": "Tue, 04 Nov 2025 04:50:50 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "video generation",
+          "runway"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5705",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: NSFW professional ai image generation or photoshop",
+      "date": "Tue, 04 Nov 2025 08:56:15 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai image",
+          "image generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "425"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5709",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: MidJourney Image Generation | Convert Script into 200 Images with\r\n Scene and Character Consistency",
+      "date": "Tue, 04 Nov 2025 09:13:35 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "image generation",
+          "midjourney"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "558"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5732",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Avatar Animator and Video Generation Expert Needed",
+      "date": "Tue, 04 Nov 2025 11:44:18 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "video generation",
+          "runway"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5771",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI video creator for prehistoric documental",
+      "date": "Tue, 04 Nov 2025 14:36:13 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "190"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5776",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Sora 2 History AI Video Creator",
+      "date": "Tue, 04 Nov 2025 14:59:25 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "235"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5863",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Generative AI Video Creator for TikTok Shop",
+      "date": "Tue, 04 Nov 2025 20:46:07 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai video",
+          "generative ai"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "607"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5898",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Generated Product Image Creation",
+      "date": "Tue, 04 Nov 2025 23:56:29 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai image",
+          "image generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5906",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI video creator for prehistoric documental",
+      "date": "Wed, 05 Nov 2025 00:52:48 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai video",
+          "video generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "190"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5916",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI UGC Image Creator for Shoe Brand",
+      "date": "Wed, 05 Nov 2025 02:42:26 +0000",
+      "score": 20,
+      "tags": {
+        "ai": [
+          "ai image",
+          "image generation"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5674",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Looking for Full-Time or Part-Time Basic TikTok Video Editor",
+      "date": "Tue, 04 Nov 2025 04:26:35 +0000",
+      "score": 19,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "interview",
+          "proposal"
+        ],
+        "budget": [
+          "4"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5708",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Ecommerce Product Image Designer for Our Brand",
+      "date": "Tue, 04 Nov 2025 09:10:18 +0000",
+      "score": 19,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "offer",
+          "proposal"
+        ],
+        "budget": [
+          "300"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5728",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Crypto Content Designer & AI Avatar Reels Creator (Web3/Finance)",
+      "date": "Tue, 04 Nov 2025 11:11:45 +0000",
+      "score": 19,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "offer",
+          "proposal"
+        ],
+        "budget": [
+          "400"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5825",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: TikTok Video Editor (Short-Form Content + Optimization)",
+      "date": "Tue, 04 Nov 2025 18:24:21 +0000",
+      "score": 19,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "contract",
+          "proposal"
+        ],
+        "budget": [
+          "30"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5834",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Video Editor for YouTube Content",
+      "date": "Tue, 04 Nov 2025 19:02:10 +0000",
+      "score": 19,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "contract",
+          "proposal"
+        ],
+        "budget": [
+          "896"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5648",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation Specialist Needed",
+      "date": "Tue, 04 Nov 2025 00:39:19 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "150"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5661",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Twin Video Creator for Digital Marketing",
+      "date": "Tue, 04 Nov 2025 02:38:10 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "800"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5667",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Image generator SORA + photoshop specialist for Ecommerce\r\n Furniture Store",
+      "date": "Tue, 04 Nov 2025 03:22:55 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai image"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "25"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5691",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Experienced AI Video Generator for 30+ Instructional “How-To” Safety Videos (Utilities Sector)",
+      "date": "Tue, 04 Nov 2025 07:22:20 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5697",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Image to Video Content Creator with Runway ML or Sora V2",
+      "date": "Tue, 04 Nov 2025 08:12:07 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "runway"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "40"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5706",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video and Photo Creation Specialist",
+      "date": "Tue, 04 Nov 2025 09:01:39 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "154"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5724",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Powered Video Editor & Creator",
+      "date": "Tue, 04 Nov 2025 10:55:15 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "340"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5736",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creator for Brand Promotional Video",
+      "date": "Tue, 04 Nov 2025 11:47:42 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "5"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5737",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creator for Mobile App Ads",
+      "date": "Tue, 04 Nov 2025 11:49:08 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5777",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Creator for Hybrid AI Video Project",
+      "date": "Tue, 04 Nov 2025 14:59:44 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "34"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5779",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: WAN.AI Video Generator and Character Replacement Expert Needed (+\r\n video editor)",
+      "date": "Tue, 04 Nov 2025 15:06:25 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5780",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation Using Specialized Software",
+      "date": "Tue, 04 Nov 2025 15:07:14 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "7"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5789",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Image Editing Specialist Needed for Mustache Addition",
+      "date": "Tue, 04 Nov 2025 15:53:47 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai image"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5845",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Editor",
+      "date": "Tue, 04 Nov 2025 19:38:53 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "200"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5846",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video Creation for YouTube Series",
+      "date": "Tue, 04 Nov 2025 19:41:56 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "172"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5911",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Faceless YouTube Video Editor for Tech/AI Content",
+      "date": "Wed, 05 Nov 2025 01:06:38 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "110"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5920",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Video - Higgsfield etc Short-Form Content Creation",
+      "date": "Wed, 05 Nov 2025 03:40:10 +0000",
+      "score": 18,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5627",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Meta Ads Designer: Static, Video and Carrousels",
+      "date": "Mon, 03 Nov 2025 22:20:02 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "760"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5630",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photo Editing for Headshot Enhancement",
+      "date": "Mon, 03 Nov 2025 22:35:00 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "440"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5639",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Animation Specialist Needed for Cozy Backgrounds",
+      "date": "Mon, 03 Nov 2025 23:21:33 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5641",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Promotional Meta Ads",
+      "date": "Mon, 03 Nov 2025 23:32:13 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "30"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5643",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editing for Software Product Demo",
+      "date": "Mon, 03 Nov 2025 23:45:52 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5644",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 🎬 TikTok Video Editor (Fixed Price – Swedish Candy Brand 🇸🇪)",
+      "date": "Mon, 03 Nov 2025 23:59:05 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "25"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5647",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short video editor for Reels",
+      "date": "Tue, 04 Nov 2025 00:26:48 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "206"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5650",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Promotional Video Creation for Mobile App",
+      "date": "Tue, 04 Nov 2025 00:55:00 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5651",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Website Banner and Talking Head Video",
+      "date": "Tue, 04 Nov 2025 00:56:58 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "250"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5653",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Creating Two Videos",
+      "date": "Tue, 04 Nov 2025 01:09:53 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "150"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5655",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: TikTok Shop UGC Content Creator for Supplement Brand",
+      "date": "Tue, 04 Nov 2025 01:30:04 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5656",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short-Form Editor (Reels/TikTok) — Remote LATAM, gyms, cafés, men’s style",
+      "date": "Tue, 04 Nov 2025 01:37:33 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "90"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5659",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Tue, 04 Nov 2025 02:21:22 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "60"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5660",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video and Logo Graphics for Gala Introduction",
+      "date": "Tue, 04 Nov 2025 02:35:13 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5662",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Engaging Meta Ads",
+      "date": "Tue, 04 Nov 2025 02:59:58 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "700"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5665",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Long-Term Video Editor for Social Media and YouTube",
+      "date": "Tue, 04 Nov 2025 03:18:12 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5666",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Graphic Designer for High-Converting Image Ads for Eyewear Brand",
+      "date": "Tue, 04 Nov 2025 03:18:47 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "35"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5668",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Family Photo Touch Ups",
+      "date": "Tue, 04 Nov 2025 03:30:02 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "455"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5669",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Construction Video Editor Needed for Engaging Reels",
+      "date": "Tue, 04 Nov 2025 03:53:58 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5671",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Create 16 Rental Reels from Walkthroughs (30s, Same End Shot)",
+      "date": "Tue, 04 Nov 2025 03:56:52 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "52"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5675",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 15-30-second Promotional Video",
+      "date": "Tue, 04 Nov 2025 04:32:19 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5676",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI Expert for Realistic Product Replacement in Images",
+      "date": "Tue, 04 Nov 2025 04:38:06 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "30"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5677",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Full-Time Video Editor ($8–12 per video, Remote)",
+      "date": "Tue, 04 Nov 2025 04:38:47 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "767"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5679",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Faceless YouTube Video Creator",
+      "date": "Tue, 04 Nov 2025 04:55:48 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5680",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Generated Realistic Pictures with Exact Facial Features",
+      "date": "Tue, 04 Nov 2025 05:05:58 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5682",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Professional for B2B SaaS Platform",
+      "date": "Tue, 04 Nov 2025 05:22:41 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "129"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5685",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: YouTube Video Editor Needed ($10 per video, Long-Term Work) (Only\r\n serious editors please)",
+      "date": "Tue, 04 Nov 2025 05:45:08 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "584"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5690",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Full-Time Social Media Video Editor Required - Long Term Job (6\r\n months +)",
+      "date": "Tue, 04 Nov 2025 07:13:53 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "750"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5693",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Editor - Static/Video Ads",
+      "date": "Tue, 04 Nov 2025 07:37:54 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "650"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5695",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Talking-Head Reels and Podcast Social Cutdowns",
+      "date": "Tue, 04 Nov 2025 08:02:49 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "30"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5698",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Animated Static Ad Designer for Supplement Brand",
+      "date": "Tue, 04 Nov 2025 08:19:06 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5704",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short Form Reel Editor for Instagram Content",
+      "date": "Tue, 04 Nov 2025 08:54:47 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "136"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5707",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor/Graphic Designer",
+      "date": "Tue, 04 Nov 2025 09:10:13 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5710",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Meta Ads Video Creation",
+      "date": "Tue, 04 Nov 2025 09:28:50 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "75"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5711",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: LinkedIn Video Editor for B2B Case Study",
+      "date": "Tue, 04 Nov 2025 09:30:57 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5712",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Video Expert for SaaS Explainer Video",
+      "date": "Tue, 04 Nov 2025 09:44:37 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5714",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video creator",
+      "date": "Tue, 04 Nov 2025 10:03:53 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "35"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5716",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Reels, Shorts & YouTube Content",
+      "date": "Tue, 04 Nov 2025 10:17:26 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "9"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5720",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Digital Video Producer Needed Urgently",
+      "date": "Tue, 04 Nov 2025 10:37:03 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5721",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor with Graphics Skills for Social Media Trailers",
+      "date": "Tue, 04 Nov 2025 10:40:34 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5723",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short-Form Content Clipping & Repurposing Expert (Up to 100\r\n Clips/Day)",
+      "date": "Tue, 04 Nov 2025 10:49:49 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5726",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Requried Full-Time Video Editor for Long and Shorts Videos Social\r\n Media",
+      "date": "Tue, 04 Nov 2025 11:01:15 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "300"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5727",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Long-Term YouTube Video Editor (Self-Improvement & Relationships)",
+      "date": "Tue, 04 Nov 2025 11:02:00 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5729",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Video Creation for Platform Review",
+      "date": "Tue, 04 Nov 2025 11:22:51 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "7"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5738",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Meta Ads Creative Designer",
+      "date": "Tue, 04 Nov 2025 11:53:05 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "60"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5741",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Looking for LONG TERM Explainer-Style Video Editor",
+      "date": "Tue, 04 Nov 2025 12:03:22 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "190"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5742",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: B-Roll Video Creation from Voiceover",
+      "date": "Tue, 04 Nov 2025 12:21:25 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "50"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5743",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Social Media Content Creator for Instagram & TikTok",
+      "date": "Tue, 04 Nov 2025 12:22:54 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5744",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Meta Paid Ads (Deadline today)",
+      "date": "Tue, 04 Nov 2025 12:31:40 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5745",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Gold Glitter Overlay on Cake Video",
+      "date": "Tue, 04 Nov 2025 12:41:09 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "180"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5746",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: DTC Meta Ads Video Editor UGC + High-Conversion Reels",
+      "date": "Tue, 04 Nov 2025 12:42:38 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5748",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: High-End Jewelry Photo Editor (Photoshop Integration)",
+      "date": "Tue, 04 Nov 2025 12:46:15 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5750",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Freelance Video Editor for Instagram Posts",
+      "date": "Tue, 04 Nov 2025 13:01:12 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "12"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5751",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Mobile Ads Video Editor",
+      "date": "Tue, 04 Nov 2025 13:06:44 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "200"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5756",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Skilled Video Editor Needed for Long and Short Form Content",
+      "date": "Tue, 04 Nov 2025 13:16:19 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "930"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5757",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Podcast video editor for social media clips (Best and most creative\r\n idea will get the gig)",
+      "date": "Tue, 04 Nov 2025 13:25:03 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5761",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Tue, 04 Nov 2025 13:59:06 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "60"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5762",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Powered Digital Video and Content Creator",
+      "date": "Tue, 04 Nov 2025 14:10:51 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "40"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5763",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Fitness Instagram Account",
+      "date": "Tue, 04 Nov 2025 14:11:43 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "216"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5764",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editing NINJA Needed for fastpaced TikToks",
+      "date": "Tue, 04 Nov 2025 14:12:14 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5765",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Static Creative Design for Meta Ad Campaign",
+      "date": "Tue, 04 Nov 2025 14:16:30 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "75"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5768",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Facebook Ads - Health & wellness niche\r\n Challenge",
+      "date": "Tue, 04 Nov 2025 14:28:03 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5781",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: YouTube video creator - Growth Hack Review (trial project, weekly\r\n work after)t",
+      "date": "Tue, 04 Nov 2025 15:08:42 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "75"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5783",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short-Form Video Editor for Instagram Reels & TikTok",
+      "date": "Tue, 04 Nov 2025 15:32:08 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "9"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5786",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Talented Instagram Reels Video Editor Needed for 3 Eye-Catching Edits",
+      "date": "Tue, 04 Nov 2025 15:34:16 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "121"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5787",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Product listing design lifestyle images AI",
+      "date": "Tue, 04 Nov 2025 15:42:08 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "859"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5790",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Short Educational Reel: Area Rug Sizing",
+      "date": "Tue, 04 Nov 2025 16:04:36 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "200"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5792",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Expert Photoshop Artist for Creative Photo Manipulation",
+      "date": "Tue, 04 Nov 2025 16:16:50 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "80"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5793",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editors Needed",
+      "date": "Tue, 04 Nov 2025 16:18:55 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "130"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5794",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Testimonial Video Series & Compilation",
+      "date": "Tue, 04 Nov 2025 16:19:57 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "250"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5795",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Graphic Designer & Video Editor",
+      "date": "Tue, 04 Nov 2025 16:20:54 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "40"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5802",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Social Media Video Overlay Designer Needed",
+      "date": "Tue, 04 Nov 2025 16:52:16 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "350"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5805",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: TikTok Video Creator for Raw, Real Healing Brand (Make It Go Viral)",
+      "date": "Tue, 04 Nov 2025 17:06:49 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "300"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5806",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Reels with Cinematic VFX Effects",
+      "date": "Tue, 04 Nov 2025 17:19:23 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "40"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5807",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Youtube Video Editor - AI Story Videos",
+      "date": "Tue, 04 Nov 2025 17:25:04 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5809",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Short Training Videos",
+      "date": "Tue, 04 Nov 2025 17:37:04 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5810",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Experienced YouTube Editor Needed - Leadership/Business Content",
+      "date": "Tue, 04 Nov 2025 17:38:31 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "800"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5812",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: World-class Designer for Social Ads",
+      "date": "Tue, 04 Nov 2025 17:42:16 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "60"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5815",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for TikTok and IG Reels",
+      "date": "Tue, 04 Nov 2025 17:51:01 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "57"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5816",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI short reel",
+      "date": "Tue, 04 Nov 2025 17:55:36 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "824"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5817",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Calm Inspirational YouTube Channel (Voice + Stock\r\n Footage + Music)",
+      "date": "Tue, 04 Nov 2025 17:56:46 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "628"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5818",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI short reel",
+      "date": "Tue, 04 Nov 2025 17:58:17 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "824"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5820",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Generated Dance Videos with Custom Characters",
+      "date": "Tue, 04 Nov 2025 18:14:42 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5821",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photo Editing Needed for Over-Edited Images",
+      "date": "Tue, 04 Nov 2025 18:16:30 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "600"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5822",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Powered Video Editor & Automation Builder for Real Estate",
+      "date": "Tue, 04 Nov 2025 18:16:40 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "150"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5823",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: DTC Meta Ads Video Editor UGC Ads",
+      "date": "Tue, 04 Nov 2025 18:20:04 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "330"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5824",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: DTC Meta Ads Video Editor UGC Ads",
+      "date": "Tue, 04 Nov 2025 18:21:02 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "330"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5826",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: We’re Hiring: Instagram Video & Carousel Editor",
+      "date": "Tue, 04 Nov 2025 18:25:20 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5827",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 🎥 Part-Time Social Media Content Editor (Fashion + AI Brand)",
+      "date": "Tue, 04 Nov 2025 18:43:31 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "5"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5837",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed – Create DTC UGC Ads Using AI (From Scratch)",
+      "date": "Tue, 04 Nov 2025 19:18:46 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "879"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5838",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Motion Graphic Editor for Short Reels and Long-Form Content",
+      "date": "Tue, 04 Nov 2025 19:19:13 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5841",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Senior Video Editor for long form editing.",
+      "date": "Tue, 04 Nov 2025 19:28:25 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "15"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5842",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Talking Head Style Videos",
+      "date": "Tue, 04 Nov 2025 19:28:32 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5843",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Educational Course & Social Media Reels",
+      "date": "Tue, 04 Nov 2025 19:31:17 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "547"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5847",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Full-time video editor needed for health brand (VSLs, long form ads)",
+      "date": "Tue, 04 Nov 2025 19:43:36 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "30"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5851",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Model Agency for Product Photo & Video Shoot",
+      "date": "Tue, 04 Nov 2025 19:52:41 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "150"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5852",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC content creator",
+      "date": "Tue, 04 Nov 2025 20:05:41 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "75"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5853",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Amazon Listing Images/AI",
+      "date": "Tue, 04 Nov 2025 20:08:01 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "851"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5856",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Experienced Video Editor Making Video Ads",
+      "date": "Tue, 04 Nov 2025 20:21:02 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "400"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5857",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Cinematic Short-Form Video Editor for LinkedIn, Twitter, Facebook &\r\n Instagram (One-Week Trial)",
+      "date": "Tue, 04 Nov 2025 20:21:30 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "85"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5860",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Expert Video Editor for Cinematic Storytelling",
+      "date": "Tue, 04 Nov 2025 20:35:14 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "30"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5862",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editing Specialist Needed",
+      "date": "Tue, 04 Nov 2025 20:43:59 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "100"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5866",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Cinematic Ad Production for Tech Cap",
+      "date": "Tue, 04 Nov 2025 21:02:17 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "326"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5870",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Designer for Product Images",
+      "date": "Tue, 04 Nov 2025 21:21:14 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5871",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: YouTube Video Editor Needed for Engaging Content",
+      "date": "Tue, 04 Nov 2025 21:21:55 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5873",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Photoshop Expert Needed for Photo Manipulation",
+      "date": "Tue, 04 Nov 2025 21:29:51 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "318"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5876",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Text Editor",
+      "date": "Tue, 04 Nov 2025 21:48:39 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5878",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Professional Video Editor for YouTube Channel",
+      "date": "Tue, 04 Nov 2025 22:12:09 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "867"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5879",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Animated Slide Creation for 18-Second Presentation",
+      "date": "Tue, 04 Nov 2025 22:22:59 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "33"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5881",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Tue, 04 Nov 2025 22:27:23 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5883",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short Form Video Editor - TikTok/IG Reels/YouTube Shorts Specialist",
+      "date": "Tue, 04 Nov 2025 22:32:11 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "668"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5884",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: AI-Driven 3D Animation Specialist Needed",
+      "date": "Tue, 04 Nov 2025 22:39:30 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "200"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5885",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Women's Dress Advertising",
+      "date": "Tue, 04 Nov 2025 22:52:53 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "490"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5887",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Short Social Media Videos",
+      "date": "Tue, 04 Nov 2025 22:57:41 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "10"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5891",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for 15-Second Advertisement",
+      "date": "Tue, 04 Nov 2025 23:17:02 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "126"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5892",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video creation for uk accountants",
+      "date": "Tue, 04 Nov 2025 23:17:35 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "560"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5893",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Short-Form Reels/TikToks",
+      "date": "Tue, 04 Nov 2025 23:24:49 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5899",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: LinkedIn Video Creation Specialist",
+      "date": "Wed, 05 Nov 2025 00:01:44 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "702"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5900",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Wed, 05 Nov 2025 00:04:57 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "60"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5901",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for Raw Footage and Screen Content Integration",
+      "date": "Wed, 05 Nov 2025 00:09:44 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "27"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5902",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Creative Video Editor",
+      "date": "Wed, 05 Nov 2025 00:18:32 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "213"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5903",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor Needed for YouTube Video Production",
+      "date": "Wed, 05 Nov 2025 00:41:33 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "45"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5905",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: E-commerce Video Editor for Facebook Ads and TikTok Ads",
+      "date": "Wed, 05 Nov 2025 00:52:10 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "25"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5907",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Graphic & Motion Designer for Shokko Founders Campaign",
+      "date": "Wed, 05 Nov 2025 00:56:59 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "170"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5908",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for Christian YouTube Channel",
+      "date": "Wed, 05 Nov 2025 00:57:55 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "250"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5910",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Ad Editor for Photo Booth Company",
+      "date": "Wed, 05 Nov 2025 01:03:14 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "705"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5912",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: UGC Creative Video Production",
+      "date": "Wed, 05 Nov 2025 01:24:46 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "8"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5913",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: 🎥 English-Speaking Video Editor for Facebook Ads (E-commerce Focus)",
+      "date": "Wed, 05 Nov 2025 01:33:10 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "25"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5915",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: meta ad video editor / direct response video editor / Trades and home\r\n improvements",
+      "date": "Wed, 05 Nov 2025 02:33:25 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "20"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5917",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Short form video editor",
+      "date": "Wed, 05 Nov 2025 02:47:37 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "500"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5918",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Urgent Video Editor Needed for Immediate Project",
+      "date": "Wed, 05 Nov 2025 02:53:55 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "834"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5921",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Job Post: AI-Generated UGC Content Creator (Short-Form Videos)",
+      "date": "Wed, 05 Nov 2025 03:46:36 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "121"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5924",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor",
+      "date": "Wed, 05 Nov 2025 04:48:06 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "262"
+        ],
+        "role": [],
+        "hourly": [
+          "30.0"
+        ]
+      },
+      "hourly_max": 30.0,
+      "role_match": false
+    },
+    {
+      "uid": "5926",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "New job: Video Editor for YouTube Faceless Channels",
+      "date": "Wed, 05 Nov 2025 05:01:55 +0000",
+      "score": 16,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork",
+          "proposal"
+        ],
+        "budget": [
+          "209"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5730",
+      "from": "\"Anton S. via Upwork\"\r\n\t<room_9a415d3721527b4a3cbeb3378fc41460@email.upwork.com>",
+      "subject": "Anton S. sent you a message",
+      "date": "Tue, 04 Nov 2025 11:30:38 +0000 (UTC)",
+      "score": 15,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "rfp",
+          "po"
+        ],
+        "upwork": [
+          "upwork"
+        ],
+        "budget": [],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5734",
+      "from": "\"Anton S. via Upwork\"\r\n\t<room_9a415d3721527b4a3cbeb3378fc41460@email.upwork.com>",
+      "subject": "Anton S. sent you a message",
+      "date": "Tue, 04 Nov 2025 11:45:14 +0000 (UTC)",
+      "score": 15,
+      "tags": {
+        "ai": [
+          "ai video"
+        ],
+        "enterprise": [
+          "rfp",
+          "po"
+        ],
+        "upwork": [
+          "upwork"
+        ],
+        "budget": [],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5725",
+      "from": "donotreply@upwork.com",
+      "subject": "Meeting with Anton",
+      "date": "Tue, 04 Nov 2025 11:00:03 +0000",
+      "score": 13,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork"
+        ],
+        "budget": [],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5782",
+      "from": "Upwork <upwork@t.upwork.com>",
+      "subject": "Upwork would love to hear your feedback",
+      "date": "Tue, 04 Nov 2025 15:12:52 +0000 (UTC)",
+      "score": 13,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "sow",
+          "po"
+        ],
+        "upwork": [
+          "upwork"
+        ],
+        "budget": [],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    },
+    {
+      "uid": "5927",
+      "from": "Upwork Notification <donotreply@upwork.com>",
+      "subject": "We’ve initiated withdrawal of your Upwork balance",
+      "date": "Wed, 05 Nov 2025 05:11:30 +0000",
+      "score": 13,
+      "tags": {
+        "ai": [],
+        "enterprise": [
+          "po",
+          "legal"
+        ],
+        "upwork": [
+          "upwork"
+        ],
+        "budget": [
+          "292"
+        ],
+        "role": [],
+        "hourly": []
+      },
+      "hourly_max": 0.0,
+      "role_match": false
+    }
+  ]
+}

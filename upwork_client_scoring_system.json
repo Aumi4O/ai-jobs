@@ -1,0 +1,155 @@
+{
+  "client_scoring_system": {
+    "description": "Scoring system for identifying high-value enterprise clients for AI image/video generation services",
+    "max_score": 100,
+    "scoring_criteria": {
+      "budget_indicators": {
+        "weight": 30,
+        "factors": {
+          "project_budget_range": {
+            "$50,000+": 30,
+            "$20,000-$49,999": 25,
+            "$10,000-$19,999": 20,
+            "$5,000-$9,999": 15,
+            "$1,000-$4,999": 10,
+            "Under $1,000": 5
+          },
+          "hourly_rate_offered": {
+            "$100+/hour": 15,
+            "$75-$99/hour": 12,
+            "$50-$74/hour": 10,
+            "$25-$49/hour": 7,
+            "Under $25/hour": 3
+          }
+        }
+      },
+      "company_indicators": {
+        "weight": 25,
+        "factors": {
+          "company_size": {
+            "Fortune_500": 25,
+            "Large_Enterprise_1000+": 20,
+            "Mid_Enterprise_100-999": 15,
+            "Small_Business_10-99": 10,
+            "Startup_Under_10": 5
+          },
+          "domain_authority": {
+            "Corporate_domain": 10,
+            "Professional_email": 7,
+            "Generic_email": 3
+          }
+        }
+      },
+      "project_complexity": {
+        "weight": 20,
+        "factors": {
+          "ai_requirements": {
+            "Custom_AI_Models": 20,
+            "Advanced_Generation": 15,
+            "Standard_AI_Tools": 10,
+            "Basic_Requirements": 5
+          },
+          "deliverable_scope": {
+            "Enterprise_Solution": 15,
+            "Multi_Platform": 12,
+            "Single_Platform": 8,
+            "Prototype_Only": 5
+          }
+        }
+      },
+      "client_history": {
+        "weight": 15,
+        "factors": {
+          "previous_spending": {
+            "$100,000+_total": 15,
+            "$50,000-$99,999_total": 12,
+            "$20,000-$49,999_total": 10,
+            "$5,000-$19,999_total": 7,
+            "Under_$5,000_total": 3
+          },
+          "project_frequency": {
+            "Regular_ongoing": 10,
+            "Multiple_projects": 7,
+            "First_time_client": 3
+          }
+        }
+      },
+      "urgency_indicators": {
+        "weight": 10,
+        "factors": {
+          "timeline": {
+            "Immediate_start": 10,
+            "Within_2_weeks": 8,
+            "Within_month": 6,
+            "Flexible_timeline": 4
+          },
+          "response_speed": {
+            "Same_day_responses": 5,
+            "Next_day_responses": 3,
+            "Slow_responses": 1
+          }
+        }
+      }
+    },
+    "red_flags": {
+      "description": "Indicators to avoid or reduce score",
+      "flags": [
+        "Unrealistic_budget_expectations",
+        "Poor_communication",
+        "Requesting_free_samples",
+        "No_clear_requirements",
+        "Payment_disputes_history",
+        "Extremely_tight_deadlines",
+        "Asking_for_spec_work"
+      ]
+    }
+  },
+  "target_keywords": {
+    "ai_image_generation": [
+      "AI image generation",
+      "Stable Diffusion",
+      "DALL-E",
+      "Midjourney",
+      "ComfyUI",
+      "ControlNet",
+      "Image synthesis",
+      "Generative AI images",
+      "Custom AI models",
+      "AI art generation",
+      "Product visualization",
+      "AI photography"
+    ],
+    "ai_video_generation": [
+      "AI video generation",
+      "Video synthesis",
+      "Runway ML",
+      "Pika Labs",
+      "AI animation",
+      "Text to video",
+      "Video AI models",
+      "Generative video",
+      "AI video editing",
+      "Motion graphics AI",
+      "Video automation",
+      "AI cinematography"
+    ],
+    "enterprise_indicators": [
+      "Enterprise solution",
+      "Scalable platform",
+      "API integration",
+      "White label",
+      "Custom deployment",
+      "Enterprise license",
+      "SLA requirements",
+      "Compliance requirements",
+      "Multi-user platform",
+      "Brand guidelines"
+    ]
+  }
+}
+
+
+
+
+
+

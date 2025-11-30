@@ -1,7 +1,7 @@
-import { HttpClient } from '../../../shared/http';
-import { Cache } from '../../../shared/cache';
-import { logger } from '../../../shared/logger';
-import { UpworkAuth } from '../../upwork-auth/src';
+import { HttpClient } from '../../../shared/http.js';
+import { Cache } from '../../../shared/cache.js';
+import { logger } from '../../../shared/logger.js';
+import { UpworkAuth } from '../../upwork-auth/src/index.js';
 
 interface GraphQLRequest {
   query: string;
@@ -11,7 +11,7 @@ interface GraphQLRequest {
 
 export class UpworkGraphQLClient {
   private http: HttpClient;
-  private cache: Cache<string, any>;
+  private cache: Cache;
   private tenantId: string;
   private auth: UpworkAuth;
 
@@ -35,7 +35,7 @@ export class UpworkGraphQLClient {
   async request<T = any>(req: GraphQLRequest, useCache: boolean = false): Promise<T> {
     const key = this.cacheKey(req);
     if (useCache && this.cache.has(key)) {
-      return this.cache.get(key) as T;
+      return this.cache.get<T>(key) as T;
     }
     const token = await this.auth.getAccessToken();
     const data = await this.http.request<T>({
@@ -51,5 +51,6 @@ export class UpworkGraphQLClient {
     return data;
   }
 }
+
 
 

@@ -1,20 +1,20 @@
-import winston from 'winston';
+function ts(): string {
+  return new Date().toISOString();
+}
 
-const { combine, timestamp, printf, colorize } = winston.format;
-
-const logFormat = printf(({ level, message, timestamp, ...meta }) => {
-  const metaText = Object.keys(meta).length ? ` ${JSON.stringify(meta)}` : '';
-  return `[${timestamp}] ${level}: ${message}${metaText}`;
-});
-
-export const logger = winston.createLogger({
-  level: process.env.LOG_LEVEL || 'info',
-  format: combine(timestamp(), logFormat),
-  transports: [
-    new winston.transports.Console({
-      format: combine(colorize(), timestamp(), logFormat),
-    }),
-  ],
-});
+export const logger = {
+  info(message: string, meta?: Record<string, unknown>) {
+    const metaText = meta && Object.keys(meta).length ? ` ${JSON.stringify(meta)}` : '';
+    console.log(`[${ts()}] info: ${message}${metaText}`);
+  },
+  warn(message: string, meta?: Record<string, unknown>) {
+    const metaText = meta && Object.keys(meta).length ? ` ${JSON.stringify(meta)}` : '';
+    console.warn(`[${ts()}] warn: ${message}${metaText}`);
+  },
+  error(message: string, meta?: Record<string, unknown>) {
+    const metaText = meta && Object.keys(meta).length ? ` ${JSON.stringify(meta)}` : '';
+    console.error(`[${ts()}] error: ${message}${metaText}`);
+  },
+};
 
 

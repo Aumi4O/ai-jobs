@@ -13,7 +13,9 @@
   "description": "",
   "type": "module",
   "devDependencies": {
+    "@types/js-yaml": "4.0.9",
     "@types/node": "22.5.4",
+    "@types/nodemailer": "6.4.15",
     "ts-node": "10.9.2",
     "typescript": "5.6.3"
   },
@@ -26,11 +28,18 @@
     "dotenv": "16.4.5",
     "execa": "8.0.1",
     "form-data": "4.0.0",
+    "imapflow": "1.0.164",
+    "js-yaml": "4.1.0",
     "lru-cache": "10.4.3",
+    "mailparser": "3.7.2",
     "node-fetch": "3.3.2",
+    "nodemailer": "6.9.13",
     "openai": "4.57.0",
     "ora": "8.1.0",
     "p-queue": "7.4.1",
+    "path-key": "4.0.0",
+    "puppeteer": "^24.22.1",
+    "twilio": "4.23.0",
     "undici": "6.19.8",
     "winston": "3.14.2",
     "zod": "3.23.8"

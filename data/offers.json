@@ -1,0 +1,16 @@
+[
+  {
+    "id": "offer:schon-email",
+    "title": "Schon Magazine - Editorial Submission",
+    "mode": "email",
+    "tags": ["fashion", "editorial", "beauty"],
+    "to": ["submissions@schonmagazine.com"]
+  },
+  {
+    "id": "offer:picter-portal",
+    "title": "PhotoVogue (Picter) - Open Call",
+    "mode": "portal",
+    "tags": ["fashion", "photo", "portrait"],
+    "url": "https://site.picter.com/discover"
+  }
+]

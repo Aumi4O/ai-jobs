@@ -1,0 +1,3273 @@
+{
+  "jobs": {},
+  "external": {},
+  "offers": {
+    "offer:schon-email": {
+      "id": "offer:schon-email",
+      "title": "Schon Magazine - Editorial Submission",
+      "mode": "email",
+      "tags": [
+        "fashion",
+        "editorial",
+        "beauty"
+      ],
+      "to": [
+        "submissions@schonmagazine.com"
+      ]
+    },
+    "offer:picter-portal": {
+      "id": "offer:picter-portal",
+      "title": "PhotoVogue (Picter) - Open Call",
+      "mode": "portal",
+      "tags": [
+        "fashion",
+        "photo",
+        "portrait"
+      ],
+      "url": "https://site.picter.com/discover"
+    },
+    "platform:ai-fashion-week": {
+      "id": "platform:ai-fashion-week",
+      "title": "AI Fashion Week (AIFW) — Open Calls & Community",
+      "mode": "portal",
+      "tags": [
+        "fashion",
+        "ai",
+        "open-call",
+        "community",
+        "alt"
+      ],
+      "url": "https://fashionweek.ai",
+      "createdAt": "2025-09-23T08:06:12.300Z"
+    },
+    "platform:the-fabricant": {
+      "id": "platform:the-fabricant",
+      "title": "The Fabricant — Digital Fashion House & Community",
+      "mode": "portal",
+      "tags": [
+        "fashion",
+        "digital-fashion",
+        "community",
+        "alt"
+      ],
+      "url": "https://thefabricant.com",
+      "createdAt": "2025-09-23T08:06:12.300Z"
+    },
+    "platform:dressx": {
+      "id": "platform:dressx",
+      "title": "DRESSX — Digital Fashion Platform & Challenges",
+      "mode": "portal",
+      "tags": [
+        "fashion",
+        "digital-fashion",
+        "challenges",
+        "alt"
+      ],
+      "url": "https://dressx.com",
+      "createdAt": "2025-09-23T08:06:12.300Z"
+    },
+    "platform:not-just-a-label": {
+      "id": "platform:not-just-a-label",
+      "title": "Not Just A Label (NJAL) — Designer Platform",
+      "mode": "portal",
+      "tags": [
+        "fashion",
+        "designer",
+        "platform",
+        "alt"
+      ],
+      "url": "https://industry.notjustalabel.com",
+      "createdAt": "2025-09-23T08:06:12.300Z"
+    },
+    "platform:openfashion": {
+      "id": "platform:openfashion",
+      "title": "OpenFashion — AI Fashion Challenge Hub",
+      "mode": "portal",
+      "tags": [
+        "fashion",
+        "ai",
+        "challenge",
+        "alt"
+      ],
+      "url": "https://open-fashion.com",
+      "createdAt": "2025-09-23T08:06:12.300Z"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/ai-fashion-challenge-contest-overview": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/ai-fashion-challenge-contest-overview",
+      "title": "AI Fashion Challenge Contest Overview",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/ai-fashion-challenge-contest-overview",
+      "budget": 500,
+      "createdAt": "2025-09-23T08:07:10.113Z",
+      "summary": " AI Fashion Challenge Contest Overview &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Cart Item adde"
+    },
+    "offer:alt:https://fashionweek.ai/": {
+      "id": "offer:alt:https://fashionweek.ai/",
+      "title": "AI Fashion Week",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/",
+      "createdAt": "2025-09-23T08:44:11.172Z",
+      "summary": " AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence &#8211; The First Ai Fashion Week 2023 Close Type at least 1 character to search SEASON #2 Winners TOP"
+    },
+    "offer:alt:https://fashionweek.ai/faqs/": {
+      "id": "offer:alt:https://fashionweek.ai/faqs/",
+      "title": "FAQs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/faqs/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " FAQs &#8211; AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence Close Type at least 1 character to search SEASON #2 Winners TOP 20 S1 RECAP PRESS FAQs Co"
+    },
+    "offer:alt:https://fashionweek.ai/guidelines/": {
+      "id": "offer:alt:https://fashionweek.ai/guidelines/",
+      "title": "Guidelines",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/guidelines/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Guidelines &#8211; AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence Close Type at least 1 character to search SEASON #2 Winners TOP 20 S1 RECAP PRESS F"
+    },
+    "offer:alt:https://fashionweek.ai/season-1/": {
+      "id": "offer:alt:https://fashionweek.ai/season-1/",
+      "title": "SEASON 1 – Recap",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/season-1/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " SEASON 1 &#8211; Recap &#8211; AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence Close Type at least 1 character to search SEASON #2 Winners TOP 20 S1 R"
+    },
+    "offer:alt:https://fashionweek.ai/aifw23-top10/valemi-by-valentina-michelazzi/": {
+      "id": "offer:alt:https://fashionweek.ai/aifw23-top10/valemi-by-valentina-michelazzi/",
+      "title": "Valemi by Valentina Michelazzi",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/aifw23-top10/valemi-by-valentina-michelazzi/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Valemi by Valentina Michelazzi &#8211; AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence Close Type at least 1 character to search SEASON #2 Winners TOP"
+    },
+    "offer:alt:https://fashionweek.ai/aifw23-top10/odyssey-by-irving-defer-christensen/": {
+      "id": "offer:alt:https://fashionweek.ai/aifw23-top10/odyssey-by-irving-defer-christensen/",
+      "title": "Odyssey by Irving Defer Christensen",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/aifw23-top10/odyssey-by-irving-defer-christensen/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Odyssey by Irving Defer Christensen &#8211; AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence Close Type at least 1 character to search SEASON #2 Winner"
+    },
+    "offer:alt:https://fashionweek.ai/aifw23-top10/gianluca-traina-unarmed-men/": {
+      "id": "offer:alt:https://fashionweek.ai/aifw23-top10/gianluca-traina-unarmed-men/",
+      "title": "Unarmed Men by Gianluca Traina",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://fashionweek.ai/aifw23-top10/gianluca-traina-unarmed-men/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Unarmed Men by Gianluca Traina &#8211; AI FASHION WEEK| Worldwide AI Fashion Week made with Artificial Intelligence Close Type at least 1 character to search SEASON #2 Winners TOP"
+    },
+    "offer:alt:https://dressx.com/?srsltid=AfmBOopJYl625StS9Yg2OjxNMQwnQYCO7KMkoLkp3cwySVl0DwNXpkYG": {
+      "id": "offer:alt:https://dressx.com/?srsltid=AfmBOopJYl625StS9Yg2OjxNMQwnQYCO7KMkoLkp3cwySVl0DwNXpkYG",
+      "title": "DRESSX.com - The world's leader in AI, AR, and avatar ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/?srsltid=AfmBOopJYl625StS9Yg2OjxNMQwnQYCO7KMkoLkp3cwySVl0DwNXpkYG",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX.com - The world’s leader in AI, AR, and avatar fashion technologies. For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US DRESSGO is a fashion"
+    },
+    "offer:alt:https://nft.dressx.com/marketplace/group/21/0/": {
+      "id": "offer:alt:https://nft.dressx.com/marketplace/group/21/0/",
+      "title": "Explore DRESSX NFTs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://nft.dressx.com/marketplace/group/21/0/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " 302 Found 302 Found nginx/1.14.0 (Ubuntu) "
+    },
+    "offer:alt:https://camera.dressx.com/": {
+      "id": "offer:alt:https://camera.dressx.com/",
+      "title": "DRESSX Camera: Fashionable Filters for Video Calls",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://camera.dressx.com/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Camera: Fashionable Filters for Video Calls --> --> DRESSX Metacloset for video calls The one and only desktop application to wear digital fashion in your video calls Email"
+    },
+    "offer:alt:https://dressx.com/news/dressx-joins-bitmoji-fashion-marketplace-on-snapchat/our-mission?srsltid=AfmBOorSIFHjsAxOJ94CbNmMumfVIQBQ5CEX_96O-QQ0fwuOACsV8gOc": {
+      "id": "offer:alt:https://dressx.com/news/dressx-joins-bitmoji-fashion-marketplace-on-snapchat/our-mission?srsltid=AfmBOorSIFHjsAxOJ94CbNmMumfVIQBQ5CEX_96O-QQ0fwuOACsV8gOc",
+      "title": "DRESSX Mission | Pioneering Digital Fashion Innovation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/news/dressx-joins-bitmoji-fashion-marketplace-on-snapchat/our-mission?srsltid=AfmBOorSIFHjsAxOJ94CbNmMumfVIQBQ5CEX_96O-QQ0fwuOACsV8gOc",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Mission | Pioneering Digital Fashion Innovation For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US AVATAR FASHION AVATAR FASHION AVATAR FASH"
+    },
+    "offer:alt:https://dressx.com/news/why-roblox-players-are-obsessed-with-fashion-games-like-dressgo/our-mission?srsltid=AfmBOorviuEwN8GTUaj8Yk_VQaqiTq_kbrR9oShA5opBE9DLjeEulXaT": {
+      "id": "offer:alt:https://dressx.com/news/why-roblox-players-are-obsessed-with-fashion-games-like-dressgo/our-mission?srsltid=AfmBOorviuEwN8GTUaj8Yk_VQaqiTq_kbrR9oShA5opBE9DLjeEulXaT",
+      "title": "DRESSX Mission | Pioneering Digital Fashion Innovation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/news/why-roblox-players-are-obsessed-with-fashion-games-like-dressgo/our-mission?srsltid=AfmBOorviuEwN8GTUaj8Yk_VQaqiTq_kbrR9oShA5opBE9DLjeEulXaT",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Mission | Pioneering Digital Fashion Innovation For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US DRESSGO DRESSGO DRESSGO Why Roblox Player"
+    },
+    "offer:alt:https://dressx.com/policies/terms-of-service?srsltid=AfmBOooERPd_6pUw1UMfgrllccM9_D_lk7zGunTdGkjJ86CMAMusbTHZ": {
+      "id": "offer:alt:https://dressx.com/policies/terms-of-service?srsltid=AfmBOooERPd_6pUw1UMfgrllccM9_D_lk7zGunTdGkjJ86CMAMusbTHZ",
+      "title": "DRESSX Terms of Service | AR, AI & Avatar Fashion Platform",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/policies/terms-of-service?srsltid=AfmBOooERPd_6pUw1UMfgrllccM9_D_lk7zGunTdGkjJ86CMAMusbTHZ",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Terms of Service | AR, AI &amp; Avatar Fashion Platform For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US Terms of Service Terms of Service"
+    },
+    "offer:alt:https://dressx.com/news/blogs-features-dressx-presents-ar-wearable-nfts-on-live-broadcast-tv-with-yahoo-finance?srsltid=AfmBOop0LQrgEPMCnmuOcOubsclsj6-rglY_qzddQpyT0WLhyRSV-xWr": {
+      "id": "offer:alt:https://dressx.com/news/blogs-features-dressx-presents-ar-wearable-nfts-on-live-broadcast-tv-with-yahoo-finance?srsltid=AfmBOop0LQrgEPMCnmuOcOubsclsj6-rglY_qzddQpyT0WLhyRSV-xWr",
+      "title": "DRESSX presents AR wearable NFTs on live broadcast TV ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/news/blogs-features-dressx-presents-ar-wearable-nfts-on-live-broadcast-tv-with-yahoo-finance?srsltid=AfmBOop0LQrgEPMCnmuOcOubsclsj6-rglY_qzddQpyT0WLhyRSV-xWr",
+      "budget": 9500,
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX presents AR wearable NFTs on live broadcast TV with Yahoo! Finance - DRESSX | World's leader in digitral fashion technologies For Individuals For Brands Our Mission About D"
+    },
+    "offer:alt:https://nft.dressx.com/marketplace/group/MAVION_x_Rebecca_Minkoff/7/1/": {
+      "id": "offer:alt:https://nft.dressx.com/marketplace/group/MAVION_x_Rebecca_Minkoff/7/1/",
+      "title": "Explore DRESSX NFTs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://nft.dressx.com/marketplace/group/MAVION_x_Rebecca_Minkoff/7/1/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " 302 Found 302 Found nginx/1.14.0 (Ubuntu) "
+    },
+    "offer:alt:https://dressx.com/policies/terms-of-service?srsltid=AfmBOoq8i9QANvc16Eo-sT-1DWEzQ2qZmM4ARCg3kDYQzPt9DXFgWF5E": {
+      "id": "offer:alt:https://dressx.com/policies/terms-of-service?srsltid=AfmBOoq8i9QANvc16Eo-sT-1DWEzQ2qZmM4ARCg3kDYQzPt9DXFgWF5E",
+      "title": "DRESSX Terms of Service | AR, AI & Avatar Fashion Platform",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/policies/terms-of-service?srsltid=AfmBOoq8i9QANvc16Eo-sT-1DWEzQ2qZmM4ARCg3kDYQzPt9DXFgWF5E",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Terms of Service | AR, AI &amp; Avatar Fashion Platform For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US Terms of Service Terms of Service"
+    },
+    "offer:alt:https://onchain.dressx.com/terms/": {
+      "id": "offer:alt:https://onchain.dressx.com/terms/",
+      "title": "Terms and Conditions",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://onchain.dressx.com/terms/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Fashion onchain Marketplace Home Market collections Search Home Market collections Login DEBUG WC Connect DEBUG WC Sign DEBUG WC Disconnect --> DEBUG WC Sepolia DEBUG WC Ma"
+    },
+    "offer:alt:https://pro.dressx.com/concept_and_creation/": {
+      "id": "offer:alt:https://pro.dressx.com/concept_and_creation/",
+      "title": "Concept & Creation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://pro.dressx.com/concept_and_creation/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX PRO Solutions / Concept and creation Concept & Creation Creating a digital look from a sketch, client brief or moodboard. DRESSX creative team takes care of the full proces"
+    },
+    "offer:alt:https://pro.dressx.com/digitizing/": {
+      "id": "offer:alt:https://pro.dressx.com/digitizing/",
+      "title": "Digitizing, Renders, and Concept Creation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://pro.dressx.com/digitizing/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX PRO Solutions / Digitizing, Renders, and Concept Creation Digitizing, Renders, and Concept Creation DRESSX offers a comprehensive range of digital services, seamlessly merg"
+    },
+    "offer:alt:https://dressx.com/b2c/dressx-me-app?srsltid=AfmBOopelVRYPstGcDGM6acjLqX3FmcZH5TxgJCQ7WTuEejS1ptotlw_": {
+      "id": "offer:alt:https://dressx.com/b2c/dressx-me-app?srsltid=AfmBOopelVRYPstGcDGM6acjLqX3FmcZH5TxgJCQ7WTuEejS1ptotlw_",
+      "title": "DRESSXME App: AI Fashion Styling Game & Virtual ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/b2c/dressx-me-app?srsltid=AfmBOopelVRYPstGcDGM6acjLqX3FmcZH5TxgJCQ7WTuEejS1ptotlw_",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSXME App: AI Fashion Styling Game &amp; Virtual Wardrobe For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US DRESSXME App: Your AI stylist for e"
+    },
+    "offer:alt:https://dressx.com/?srsltid=AfmBOordmmI8xfcuxzOad30sSEUhGrUIRcRVVTt63fjbiJP4xYdcd3cP": {
+      "id": "offer:alt:https://dressx.com/?srsltid=AfmBOordmmI8xfcuxzOad30sSEUhGrUIRcRVVTt63fjbiJP4xYdcd3cP",
+      "title": "DRESSX.com - The world's leader in AI, AR, and avatar ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/?srsltid=AfmBOordmmI8xfcuxzOad30sSEUhGrUIRcRVVTt63fjbiJP4xYdcd3cP",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX.com - The world’s leader in AI, AR, and avatar fashion technologies. For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US DRESSGO is a fashion"
+    },
+    "offer:alt:https://dressx.com/news/why-roblox-players-are-obsessed-with-fashion-games-like-dressgo/our-mission?srsltid=AfmBOopJkp_gUBdLXcjgL18mENy_zk2jJEgGrkpMlrXl4WoRcYFdccn3": {
+      "id": "offer:alt:https://dressx.com/news/why-roblox-players-are-obsessed-with-fashion-games-like-dressgo/our-mission?srsltid=AfmBOopJkp_gUBdLXcjgL18mENy_zk2jJEgGrkpMlrXl4WoRcYFdccn3",
+      "title": "DRESSX Mission | Pioneering Digital Fashion Innovation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/news/why-roblox-players-are-obsessed-with-fashion-games-like-dressgo/our-mission?srsltid=AfmBOopJkp_gUBdLXcjgL18mENy_zk2jJEgGrkpMlrXl4WoRcYFdccn3",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Mission | Pioneering Digital Fashion Innovation For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US DRESSGO DRESSGO DRESSGO Why Roblox Player"
+    },
+    "offer:alt:https://dressx.com/b2c/dressx-me-app?srsltid=AfmBOoo666ILeZiWq_DBAPOqxjl7HKmxqD6SnyNec5Qiv0mKAVTuogKe": {
+      "id": "offer:alt:https://dressx.com/b2c/dressx-me-app?srsltid=AfmBOoo666ILeZiWq_DBAPOqxjl7HKmxqD6SnyNec5Qiv0mKAVTuogKe",
+      "title": "DRESSXME App: AI Fashion Styling Game & Virtual ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/b2c/dressx-me-app?srsltid=AfmBOoo666ILeZiWq_DBAPOqxjl7HKmxqD6SnyNec5Qiv0mKAVTuogKe",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSXME App: AI Fashion Styling Game &amp; Virtual Wardrobe For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US DRESSXME App: Your AI stylist for e"
+    },
+    "offer:alt:https://dressx.com/news/dressx-launches-dressgo-its-first-game-on-roblox-with-puma-as-launch-partner/our-mission?srsltid=AfmBOorcqas6yYTuQCova9jmkC5ewab3enciCpHgkQ248Kbhn7QwM4Fm": {
+      "id": "offer:alt:https://dressx.com/news/dressx-launches-dressgo-its-first-game-on-roblox-with-puma-as-launch-partner/our-mission?srsltid=AfmBOorcqas6yYTuQCova9jmkC5ewab3enciCpHgkQ248Kbhn7QwM4Fm",
+      "title": "DRESSX Mission | Pioneering Digital Fashion Innovation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/news/dressx-launches-dressgo-its-first-game-on-roblox-with-puma-as-launch-partner/our-mission?srsltid=AfmBOorcqas6yYTuQCova9jmkC5ewab3enciCpHgkQ248Kbhn7QwM4Fm",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Mission | Pioneering Digital Fashion Innovation For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US ANNOUNCEMENT ANNOUNCEMENT ANNOUNCEMENT DR"
+    },
+    "offer:alt:https://dressx.com/pages/sustainability-prosperity?srsltid=AfmBOorcSqYM193Fruhd2S-L7EXrZ09gR4UYXWKM3L_MUG6xs5e4zf9u": {
+      "id": "offer:alt:https://dressx.com/pages/sustainability-prosperity?srsltid=AfmBOorcSqYM193Fruhd2S-L7EXrZ09gR4UYXWKM3L_MUG6xs5e4zf9u",
+      "title": "DRESSX Terms of Service | AR, AI & Avatar Fashion Platform",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/pages/sustainability-prosperity?srsltid=AfmBOorcSqYM193Fruhd2S-L7EXrZ09gR4UYXWKM3L_MUG6xs5e4zf9u",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Terms of Service | AR, AI &amp; Avatar Fashion Platform For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US Prosperity Prosperity Prosperity "
+    },
+    "offer:alt:https://dressx.com/news/new-on-dressxme-face-swap-your-way-into-any-look/our-mission?srsltid=AfmBOorIDRj8Vq-zk-lHqvRLabR5_kDYn_JWkhyPTylb_IZxobQr8moX": {
+      "id": "offer:alt:https://dressx.com/news/new-on-dressxme-face-swap-your-way-into-any-look/our-mission?srsltid=AfmBOorIDRj8Vq-zk-lHqvRLabR5_kDYn_JWkhyPTylb_IZxobQr8moX",
+      "title": "DRESSX Mission | Pioneering Digital Fashion Innovation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://dressx.com/news/new-on-dressxme-face-swap-your-way-into-any-look/our-mission?srsltid=AfmBOorIDRj8Vq-zk-lHqvRLabR5_kDYn_JWkhyPTylb_IZxobQr8moX",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX Mission | Pioneering Digital Fashion Innovation For Individuals For Brands Our Mission About DRESSX News &amp; Insights CONTACT US NEWS NEWS NEWS New on DRESSXME: Face Swap"
+    },
+    "offer:alt:https://enterprise.dressx.com/gap/": {
+      "id": "offer:alt:https://enterprise.dressx.com/gap/",
+      "title": "GAP",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://enterprise.dressx.com/gap/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " DRESSX PRO Case Studies / GAP GAP DRESSX partnered with GAP to bring the #GapLogoRemix challenge winning designs to the digital world. Previously, GAP announced its #GapLogoRemix "
+    },
+    "offer:alt:https://store.dressx.com/collections/crosty": {
+      "id": "offer:alt:https://store.dressx.com/collections/crosty",
+      "title": "CROSTY",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://store.dressx.com/collections/crosty",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Preferences and not your theme --> CROSTY &ndash; DRESSX / More Dash Inc. dba DRESSX My Cart Close Shop now New Arrivals All Collections Accessories Bodywear Bottoms Dresses Headw"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/asvoff-milan-submissions-open-call": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/asvoff-milan-submissions-open-call",
+      "title": "ASVOFF Milan Submissions - Open Call",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/asvoff-milan-submissions-open-call",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " ASVOFF Milan Submissions - Open Call | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Succ"
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/extendedphenotype/project-weardance": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/extendedphenotype/project-weardance",
+      "title": "project - weardance",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/extendedphenotype/project-weardance",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " project - weardance | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showc"
+    },
+    "offer:alt:https://industry.notjustalabel.com/about/njal": {
+      "id": "offer:alt:https://industry.notjustalabel.com/about/njal",
+      "title": "About NJAL",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/about/njal",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " About NJAL | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase &amp;"
+    },
+    "offer:alt:https://industry.notjustalabel.com/editorial/introducing-njal": {
+      "id": "offer:alt:https://industry.notjustalabel.com/editorial/introducing-njal",
+      "title": "Introducing NJAL+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/editorial/introducing-njal",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Introducing NJAL+ | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcas"
+    },
+    "offer:alt:https://industry.notjustalabel.com/naima-trabelsi": {
+      "id": "offer:alt:https://industry.notjustalabel.com/naima-trabelsi",
+      "title": "Naima Trabelsi Designer Brand & Products",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/naima-trabelsi",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Naima Trabelsi Designer Brand &amp; Products | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Miss"
+    },
+    "offer:alt:https://industry.notjustalabel.com/editorial/welcome-new-njal": {
+      "id": "offer:alt:https://industry.notjustalabel.com/editorial/welcome-new-njal",
+      "title": "Welcome To The New NJAL",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/editorial/welcome-new-njal",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Welcome To The New NJAL | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories S"
+    },
+    "offer:alt:https://industry.notjustalabel.com/editorial/graduate-season-review": {
+      "id": "offer:alt:https://industry.notjustalabel.com/editorial/graduate-season-review",
+      "title": "Graduate Season Review",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/editorial/graduate-season-review",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Graduate Season Review | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Sh"
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/mamkam/unfinished-0": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/mamkam/unfinished-0",
+      "title": "Unfinished",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/mamkam/unfinished-0",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Unfinished | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase &amp;"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/asvoff-roma-call-submissions": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/asvoff-roma-call-submissions",
+      "title": "ASVOFF ROMA - Call For Submissions",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/asvoff-roma-call-submissions",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " ASVOFF ROMA - Call For Submissions | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Succes"
+    },
+    "offer:alt:https://industry.notjustalabel.com/faq": {
+      "id": "offer:alt:https://industry.notjustalabel.com/faq",
+      "title": "FAQ",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/faq",
+      "budget": 100,
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " FAQ | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase &amp; Sell B"
+    },
+    "offer:alt:https://industry.notjustalabel.com/dhenze": {
+      "id": "offer:alt:https://industry.notjustalabel.com/dhenze",
+      "title": "Dhenze Designer Brand & Products",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/dhenze",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Dhenze Designer Brand &amp; Products | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Succ"
+    },
+    "offer:alt:https://industry.notjustalabel.com/editorial/njal-lands-new-york-city": {
+      "id": "offer:alt:https://industry.notjustalabel.com/editorial/njal-lands-new-york-city",
+      "title": "NJAL Lands in New York City",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/editorial/njal-lands-new-york-city",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " NJAL Lands in New York City | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stori"
+    },
+    "offer:alt:https://industry.notjustalabel.com/editorial/voice-x-njal": {
+      "id": "offer:alt:https://industry.notjustalabel.com/editorial/voice-x-njal",
+      "title": "The Voice x NJAL",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/editorial/voice-x-njal",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " The Voice x NJAL | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase"
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/roisin/second-skin-integument-runway": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/roisin/second-skin-integument-runway",
+      "title": "Second Skin, INTEGUMENT RUNWAY",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/roisin/second-skin-integument-runway",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Second Skin, INTEGUMENT RUNWAY | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success St"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/lure": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/lure",
+      "title": "Lure",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/lure",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Lure | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase &amp; Sell "
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/peter1/boxer-brief-collection": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/peter1/boxer-brief-collection",
+      "title": "Boxer Brief Collection",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/peter1/boxer-brief-collection",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Boxer Brief Collection | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Sh"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/the-daily-brief": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/the-daily-brief",
+      "title": "The Daily Brief",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/the-daily-brief",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " The Daily Brief | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase "
+    },
+    "offer:alt:https://industry.notjustalabel.com/maria-aristidou": {
+      "id": "offer:alt:https://industry.notjustalabel.com/maria-aristidou",
+      "title": "Maria Aristidou Designer Brand & Products",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/maria-aristidou",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Maria Aristidou Designer Brand &amp; Products | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mis"
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/nikiniswimandskin/go-nude": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/nikiniswimandskin/go-nude",
+      "title": "Go Nude",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/nikiniswimandskin/go-nude",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Go Nude | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase &amp; Se"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/a-brief-history-of-our-circle": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/a-brief-history-of-our-circle",
+      "title": "A brief history of our Circle",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/a-brief-history-of-our-circle",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " A brief history of our Circle | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Sto"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/a-brief-history-of-our-london-slim-wallet-0": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/a-brief-history-of-our-london-slim-wallet-0",
+      "title": "A brief history of our London Slim Wallet",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/a-brief-history-of-our-london-slim-wallet-0",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " A brief history of our London Slim Wallet | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission"
+    },
+    "offer:alt:https://industry.notjustalabel.com/ishara-jayathilake": {
+      "id": "offer:alt:https://industry.notjustalabel.com/ishara-jayathilake",
+      "title": "Ishara Jayathilake Designer Brand & Products",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/ishara-jayathilake",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Ishara Jayathilake Designer Brand &amp; Products | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our "
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/monaswims/aellai-collection": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/monaswims/aellai-collection",
+      "title": "AELLAI COLLECTION",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/monaswims/aellai-collection",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " AELLAI COLLECTION | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcas"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/denim-challenge": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/denim-challenge",
+      "title": "Denim Challenge",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/denim-challenge",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Denim Challenge | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success Stories Showcase "
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/liwen/be-bold-be-you-shein-x-100k-challenge": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/liwen/be-bold-be-you-shein-x-100k-challenge",
+      "title": "BE BOLD BE YOU - FOR SHEIN X 100K CHALLENGE",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/liwen/be-bold-be-you-shein-x-100k-challenge",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " BE BOLD BE YOU - FOR SHEIN X 100K CHALLENGE | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Missi"
+    },
+    "offer:alt:https://industry.notjustalabel.com/collection/rebeccamarsden/woolmark-perpormance-challenge": {
+      "id": "offer:alt:https://industry.notjustalabel.com/collection/rebeccamarsden/woolmark-perpormance-challenge",
+      "title": "woolmark perpormance challenge",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/collection/rebeccamarsden/woolmark-perpormance-challenge",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " woolmark perpormance challenge | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success St"
+    },
+    "offer:alt:https://industry.notjustalabel.com/video/halina-mrozek-ca-reimagine-design-challenge-part-1": {
+      "id": "offer:alt:https://industry.notjustalabel.com/video/halina-mrozek-ca-reimagine-design-challenge-part-1",
+      "title": "Halina Mrozek - C&A - The Reimagine Design Challenge",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/video/halina-mrozek-ca-reimagine-design-challenge-part-1",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Halina Mrozek - C&amp;A - The Reimagine Design Challenge - Part 1 | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL N"
+    },
+    "offer:alt:https://industry.notjustalabel.com/node/719812": {
+      "id": "offer:alt:https://industry.notjustalabel.com/node/719812",
+      "title": "Green Challenge by CLEAR TO RAIN",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/node/719812",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Green Challenge by CLEAR TO RAIN | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Success "
+    },
+    "offer:alt:https://industry.notjustalabel.com/editorial/not-just-label-expands-flagship-united-states": {
+      "id": "offer:alt:https://industry.notjustalabel.com/editorial/not-just-label-expands-flagship-united-states",
+      "title": "Not Just a Label Expands With Flagship in the United States",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/editorial/not-just-label-expands-flagship-united-states",
+      "budget": 825,
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Not Just a Label Expands With Flagship in the United States | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Be"
+    },
+    "offer:alt:https://industry.notjustalabel.com/ying-lai": {
+      "id": "offer:alt:https://industry.notjustalabel.com/ying-lai",
+      "title": "On Ying Lai Designer Brand & Products",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/ying-lai",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " On Ying Lai Designer Brand &amp; Products | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission"
+    },
+    "offer:alt:https://industry.notjustalabel.com/lous": {
+      "id": "offer:alt:https://industry.notjustalabel.com/lous",
+      "title": "lous Designer Brand & Products",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://industry.notjustalabel.com/lous",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " lous Designer Brand &amp; Products | NOT JUST A LABEL Skip to main content Menu Log in Main menu The Shop Designers Collections Features Join NJAL NJAL Benefits Our Mission Succes"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/utilize-photoshop-beta-ai-for-fashion": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/utilize-photoshop-beta-ai-for-fashion",
+      "title": "Utilizing Photoshop (Beta) AI for Fashion!",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/utilize-photoshop-beta-ai-for-fashion",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Utilizing Photoshop (Beta) AI for Fashion! &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Cart Item"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/a-collection-of-ai-generated-artworks-introducing-the-charm-of-design-prompt-books-1-3": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/a-collection-of-ai-generated-artworks-introducing-the-charm-of-design-prompt-books-1-3",
+      "title": "A Collection of AI-Generated Artworks: Introducing ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/a-collection-of-ai-generated-artworks-introducing-the-charm-of-design-prompt-books-1-3",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " A Collection of AI-Generated Artworks: Introducing the Charm of Design &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company"
+    },
+    "offer:alt:https://open-fashion.com/pages/privacy-policy": {
+      "id": "offer:alt:https://open-fashion.com/pages/privacy-policy",
+      "title": "Privacy Policy",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/pages/privacy-policy",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Privacy Policy &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Cart Item added to your cart View my "
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/operation-and-impact-of-internal-fashion-contests": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/operation-and-impact-of-internal-fashion-contests",
+      "title": "Operation and Impact of Internal Fashion Contests",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/operation-and-impact-of-internal-fashion-contests",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Operation and Impact of Internal Fashion Contests &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Ca"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/maison-ai-creating-contest-images-with-the-image-generation-feature": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/maison-ai-creating-contest-images-with-the-image-generation-feature",
+      "title": "Maison AI: Creating Contest Images with the ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/maison-ai-creating-contest-images-with-the-image-generation-feature",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Maison AI: Creating Contest Images with the Image Generation Feature &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/ai-fashion-week-participation-experience-the-emergence-of-ai-fashion-designers-in-the-fashion-industry": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/ai-fashion-week-participation-experience-the-emergence-of-ai-fashion-designers-in-the-fashion-industry",
+      "title": "AI Fashion Week Participation Experience: The Emergence ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/ai-fashion-week-participation-experience-the-emergence-of-ai-fashion-designers-in-the-fashion-industry",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " AI Fashion Week Participation Experience: The Emergence of AI Fashion &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company "
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/incorporating-abstract-expressions-into-clothing-design-with-midjourney": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/incorporating-abstract-expressions-into-clothing-design-with-midjourney",
+      "title": "Incorporating Abstract Expressions into Clothing Design ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/incorporating-abstract-expressions-into-clothing-design-with-midjourney",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Incorporating Abstract Expressions into Clothing Design with Midjourne &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/ends-in-10-days-unmissable-highlights-of-the-ai-fashion-challenge": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/ends-in-10-days-unmissable-highlights-of-the-ai-fashion-challenge",
+      "title": "Ends in 10 days! Unmissable Highlights of the AI Fashion ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/ends-in-10-days-unmissable-highlights-of-the-ai-fashion-challenge",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Ends in 10 days! Unmissable Highlights of the AI Fashion Challenge &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/unlimited-possibilities-navigating-to-the-brands-and-their-worlds-inside-vrchat": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/unlimited-possibilities-navigating-to-the-brands-and-their-worlds-inside-vrchat",
+      "title": "Navigating to the Brands and Their Worlds inside 'VRChat'",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/unlimited-possibilities-navigating-to-the-brands-and-their-worlds-inside-vrchat",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Unlimited Possibilities: Navigating to the Brands and Their Worlds ins &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/creating-a-lookbook-for-the-accrelando-ai-brand-with-midjourney": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/creating-a-lookbook-for-the-accrelando-ai-brand-with-midjourney",
+      "title": "Creating a Lookbook for the 'accrelando.Ai' Brand with ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/creating-a-lookbook-for-the-accrelando-ai-brand-with-midjourney",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Creating a Lookbook for the &#39;accrelando.Ai&#39; Brand with Midjourney! &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Com"
+    },
+    "offer:alt:https://open-fashion.com/": {
+      "id": "offer:alt:https://open-fashion.com/",
+      "title": "OpenFashion - AI Fashion Platform",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " OpenFashion - AI Fashion Platform Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Cart Item added to your cart View my c"
+    },
+    "offer:alt:https://open-fashion.com/pages/ai-fashion-platform-for-next-gen-fashion": {
+      "id": "offer:alt:https://open-fashion.com/pages/ai-fashion-platform-for-next-gen-fashion",
+      "title": "AI Fashion Platform for Next-gen Fashion",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/pages/ai-fashion-platform-for-next-gen-fashion",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " AI Fashion Platform for Next-gen Fashion &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Cart Item a"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/for-beginners-take-on-the-ai-fashion-challenge": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/for-beginners-take-on-the-ai-fashion-challenge",
+      "title": "【For Beginners!】Take on the AI Fashion Challenge",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/for-beginners-take-on-the-ai-fashion-challenge",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " 【For Beginners!】Take on the AI Fashion Challenge &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Car"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/ai-fashion-challenge-is-an-online-ai-fashion-design-contest": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/ai-fashion-challenge-is-an-online-ai-fashion-design-contest",
+      "title": "AI Fashion challenge is an online AI Fashion Design contest",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/ai-fashion-challenge-is-an-online-ai-fashion-design-contest",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " AI Fashion challenge is an online AI Fashion Design contest &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search"
+    },
+    "offer:alt:https://open-fashion.com/blogs/article/what-are-the-challenges-points-to-note-when-using-midjourney-describe-for-generating-fashion-images": {
+      "id": "offer:alt:https://open-fashion.com/blogs/article/what-are-the-challenges-points-to-note-when-using-midjourney-describe-for-generating-fashion-images",
+      "title": "[What are the Challenges?] Points to Note When Using ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/blogs/article/what-are-the-challenges-points-to-note-when-using-midjourney-describe-for-generating-fashion-images",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " [What are the Challenges?] Points to Note When Using Midjourney / desc &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company"
+    },
+    "offer:alt:https://open-fashion.com/pages/brand-service": {
+      "id": "offer:alt:https://open-fashion.com/pages/brand-service",
+      "title": "Brand&Service",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "platform"
+      ],
+      "url": "https://open-fashion.com/pages/brand-service",
+      "createdAt": "2025-09-23T08:44:11.174Z",
+      "summary": " Brand&amp;Service &ndash; OpenFashion Skip to content Platform Blog Company 日本語 Log in Twitter Instagram Platform Blog Company 日本語 Search Log in Cart Item added to your cart View "
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/location/remote": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/location/remote",
+      "title": "Remote AI Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/location/remote",
+      "budget": 150,
+      "createdAt": "2025-09-23T09:14:55.844Z",
+      "summary": " Remote AI Jobs | AI Artist Jobs Blog Newsletter Login Post a Job 💻 Remote AI Jobs 108 opportunities available Work from anywhere with top companies offering remote AI artist posi"
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/ai-artists-2": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/ai-artists-2",
+      "title": "AI Artists at Bionic Tribes - AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-artists-2",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Artists at Bionic Tribes | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs B AI Artists Bionic Tribes Contract 📍 London 💰 Not specified 📅 Posted 2 months ago Ca"
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/ai-artist-17": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/ai-artist-17",
+      "title": "\"S\" entertainment - AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-artist-17",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Artist at &quot;S&quot; entertainment | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs &quot; AI Artist &quot;S&quot; entertainment Contract 📍 Remote 💰 Not spec"
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/ai-content-creatorartisttechnical-artist": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/ai-content-creatorartisttechnical-artist",
+      "title": "AI Content Creator/Artist/Technical Artist at MasterClass | AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-content-creatorartisttechnical-artist",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Content Creator/Artist/Technical Artist at MasterClass | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs M AI Content Creator/Artist/Technical Artist MasterClass C"
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/ai-generative-artist": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/ai-generative-artist",
+      "title": "AI Generative Artist at Team Atlas LLC | AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-generative-artist",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Generative Artist at Team Atlas LLC | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs T AI Generative Artist Team Atlas LLC Contract 📍 Remote 💰 Not specified 📅 "
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/gen-ai-artist": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/gen-ai-artist",
+      "title": "Gen AI Artist at Staircase Studios",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/gen-ai-artist",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " Gen AI Artist at Staircase Studios | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs S Gen AI Artist Staircase Studios Contract 📍 Remote 💰 Not specified 📅 Posted 7"
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/generative-artist-generative-cinematic-stills": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/generative-artist-generative-cinematic-stills",
+      "title": "Generative Cinematic Stills at Latent Space Media | AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/generative-artist-generative-cinematic-stills",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " Generative Artist - Generative Cinematic Stills at Latent Space Media | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs L Generative Artist - Generative Cinematic Sti"
+    },
+    "offer:alt:https://aiartistjobs.co/jobs/generative-artist-generative-video-comfyui-specialist": {
+      "id": "offer:alt:https://aiartistjobs.co/jobs/generative-artist-generative-video-comfyui-specialist",
+      "title": "Generative Video & ComfyUI Specialist - AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://aiartistjobs.co/jobs/generative-artist-generative-video-comfyui-specialist",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " Generative Artist - Generative Video &amp; ComfyUI Specialist at Latent Space Media | AI Artist Jobs Blog Newsletter Login Post a Job Back to jobs L Generative Artist - Generative"
+    },
+    "offer:alt:https://www.mediabistro.com/jobs/1591795597-senior-ai-ux-designer-job-at-hiveco-in-toronto": {
+      "id": "offer:alt:https://www.mediabistro.com/jobs/1591795597-senior-ai-ux-designer-job-at-hiveco-in-toronto",
+      "title": "Senior AI UX Designer Job at hive.co in Toronto",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1591795597-senior-ai-ux-designer-job-at-hiveco-in-toronto",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " hive.co is hiring: Senior AI UX Designer in Toronto at hive.co Job | Mediabistro Open main menu Find a Creative Job Creative Job Alerts Career Services Resources Post Jobs Log In "
+    },
+    "offer:alt:https://www.mediabistro.com/jobs/1591500832-ai-product-designer-gemini-app-ux": {
+      "id": "offer:alt:https://www.mediabistro.com/jobs/1591500832-ai-product-designer-gemini-app-ux",
+      "title": "AI Product Designer, Gemini App UX at DeepMind Job",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1591500832-ai-product-designer-gemini-app-ux",
+      "budget": 224,
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Product Designer, Gemini App UX at DeepMind Job | Mediabistro Open main menu Find a Creative Job Creative Job Alerts Career Services Resources Post Jobs Log In Sign Up DeepMind"
+    },
+    "offer:alt:https://www.mediabistro.com/jobs/1586585670-advanced-ai-ux-designer": {
+      "id": "offer:alt:https://www.mediabistro.com/jobs/1586585670-advanced-ai-ux-designer",
+      "title": "Advanced AI UX Designer at Accenture Job",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1586585670-advanced-ai-ux-designer",
+      "budget": 293,
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " Advanced AI UX Designer at Accenture Job | Mediabistro Open main menu Find a Creative Job Creative Job Alerts Career Services Resources Post Jobs Log In Sign Up Accenture Advanced"
+    },
+    "offer:alt:https://www.mediabistro.com/jobs/1580249421-ai-product-designer-gemini-app-ux-operations-mountain-view-california-us-new": {
+      "id": "offer:alt:https://www.mediabistro.com/jobs/1580249421-ai-product-designer-gemini-app-ux-operations-mountain-view-california-us-new",
+      "title": "AI Product Designer, Gemini App UX Operations Mountain ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1580249421-ai-product-designer-gemini-app-ux-operations-mountain-view-california-us-new",
+      "budget": 224,
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Product Designer, Gemini App UX Operations Mountain View, California, US; New at DeepMind Technologies Limited Job | Mediabistro Open main menu Find a Creative Job Creative Job"
+    },
+    "offer:alt:https://www.mediabistro.com/jobs/1455057375-performance-creative-contractor-ai": {
+      "id": "offer:alt:https://www.mediabistro.com/jobs/1455057375-performance-creative-contractor-ai",
+      "title": "Performance Creative Contractor (AI) at Seer Interactive Job",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1455057375-performance-creative-contractor-ai",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " Performance Creative Contractor (AI) at Seer Interactive Job | Mediabistro Open main menu Find a Creative Job Creative Job Alerts Career Services Resources Post Jobs Log In Sign U"
+    },
+    "offer:alt:https://jobs.workable.com/view/ar9F2MXHTX8DWjg9CV51eu/hybrid-ai-artist---industrial-color-in-new-york-at-cocreativ": {
+      "id": "offer:alt:https://jobs.workable.com/view/ar9F2MXHTX8DWjg9CV51eu/hybrid-ai-artist---industrial-color-in-new-york-at-cocreativ",
+      "title": "AI Artist - Industrial Color | CoCreativ",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://jobs.workable.com/view/ar9F2MXHTX8DWjg9CV51eu/hybrid-ai-artist---industrial-color-in-new-york-at-cocreativ",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " AI Artist - Industrial Color | CoCreativ | Jobs By Workable "
+    },
+    "offer:alt:https://jobs.workable.com/view/gS5bmcnoQspemkachqRbgD/hybrid-generative-ai-production-artist-in-los-angeles-at-space150": {
+      "id": "offer:alt:https://jobs.workable.com/view/gS5bmcnoQspemkachqRbgD/hybrid-generative-ai-production-artist-in-los-angeles-at-space150",
+      "title": "Generative AI Production Artist | space150",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://jobs.workable.com/view/gS5bmcnoQspemkachqRbgD/hybrid-generative-ai-production-artist-in-los-angeles-at-space150",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": "Redirecting to /view/ib7Ygke5LZzmpdMR1Fqskb/hybrid-generative-ai-production-artist-in-los-angeles-at-space150."
+    },
+    "offer:alt:https://jobs.workable.com/view/wya9U6Ai6cWxfw1GhwHxEv/hybrid-3d-artist%2C-ai-native-outsourcing-studio-(mexico)-in-granada-at-assethub": {
+      "id": "offer:alt:https://jobs.workable.com/view/wya9U6Ai6cWxfw1GhwHxEv/hybrid-3d-artist%2C-ai-native-outsourcing-studio-(mexico)-in-granada-at-assethub",
+      "title": "3D artist, AI-native outsourcing studio (Mexico) | AssetHub",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://jobs.workable.com/view/wya9U6Ai6cWxfw1GhwHxEv/hybrid-3d-artist%2C-ai-native-outsourcing-studio-(mexico)-in-granada-at-assethub",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " 3D artist, AI-native outsourcing studio (Mexico) | AssetHub | Jobs By Workable "
+    },
+    "offer:alt:https://jobs.workable.com/view/vi8pNcxEcTeTr6jFCSY1iC/remote-artist-resource-manager-in-united-states-at-secret-level": {
+      "id": "offer:alt:https://jobs.workable.com/view/vi8pNcxEcTeTr6jFCSY1iC/remote-artist-resource-manager-in-united-states-at-secret-level",
+      "title": "Artist Resource Manager | Secret Level",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://jobs.workable.com/view/vi8pNcxEcTeTr6jFCSY1iC/remote-artist-resource-manager-in-united-states-at-secret-level",
+      "createdAt": "2025-09-23T09:14:55.848Z",
+      "summary": " Artist Resource Manager | Secret Level | Jobs By Workable "
+    },
+    "offer:alt:https://jobs.workable.com/company/9YvqMRps8ThdX4tvZApRxS/jobs-at-assethub": {
+      "id": "offer:alt:https://jobs.workable.com/company/9YvqMRps8ThdX4tvZApRxS/jobs-at-assethub",
+      "title": "AssetHub | Jobs By Workable",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://jobs.workable.com/company/9YvqMRps8ThdX4tvZApRxS/jobs-at-assethub",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " AssetHub | Jobs By Workable "
+    },
+    "offer:alt:http://resourcefultalentgroup.com/executive-assistant/": {
+      "id": "offer:alt:http://resourcefultalentgroup.com/executive-assistant/",
+      "title": "Executive Assistant",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "http://resourcefultalentgroup.com/executive-assistant/",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " 302 Found Found The document has moved here . "
+    },
+    "offer:alt:http://resourcefultalentgroup.com/about-us/": {
+      "id": "offer:alt:http://resourcefultalentgroup.com/about-us/",
+      "title": "About Us",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "http://resourcefultalentgroup.com/about-us/",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " 302 Found Found The document has moved here . "
+    },
+    "offer:alt:http://resourcefultalentgroup.com/product-manager/": {
+      "id": "offer:alt:http://resourcefultalentgroup.com/product-manager/",
+      "title": "Product Manager",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "http://resourcefultalentgroup.com/product-manager/",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " 302 Found Found The document has moved here . "
+    },
+    "offer:alt:http://resourcefultalentgroup.com/private-client-advisor-luxury-jewelry/": {
+      "id": "offer:alt:http://resourcefultalentgroup.com/private-client-advisor-luxury-jewelry/",
+      "title": "Private Client Advisor - Luxury Jewelry",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "http://resourcefultalentgroup.com/private-client-advisor-luxury-jewelry/",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " 302 Found Found The document has moved here . "
+    },
+    "offer:alt:http://resourcefultalentgroup.com/ai-creative-artist/": {
+      "id": "offer:alt:http://resourcefultalentgroup.com/ai-creative-artist/",
+      "title": "AI Creative Artist",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "http://resourcefultalentgroup.com/ai-creative-artist/",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " 302 Found Found The document has moved here . "
+    },
+    "offer:alt:https://www.brkfst.io/how-ai-is-reshaping-the-creator-economy/": {
+      "id": "offer:alt:https://www.brkfst.io/how-ai-is-reshaping-the-creator-economy/",
+      "title": "How AI is Reshaping The Creator Economy",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt"
+      ],
+      "url": "https://www.brkfst.io/how-ai-is-reshaping-the-creator-economy/",
+      "createdAt": "2025-09-23T09:14:55.849Z",
+      "summary": " How AI is Reshaping The Creator Economy - Brkfst.io Skip to content Logo For Brands How We Do It Case Studies Partners Newsletter For Creators How It Works University --> Login Ge"
+    },
+    "offer:web:https://aiartistjobs.co/": {
+      "id": "offer:web:https://aiartistjobs.co/",
+      "title": "AI Artist Jobs | Find Your Next Creative Opportunity",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/",
+      "budget": 150
+    },
+    "offer:web:https://curiousrefuge.com/ai-jobs-board": {
+      "id": "offer:web:https://curiousrefuge.com/ai-jobs-board",
+      "title": "Creative AI Jobs Board | AI Video, Artist, and Filmmaking Jobs (Full ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://curiousrefuge.com/ai-jobs-board"
+    },
+    "offer:web:https://aijobs.ai/artist": {
+      "id": "offer:web:https://aijobs.ai/artist",
+      "title": "AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aijobs.ai/artist",
+      "budget": 100
+    },
+    "offer:web:https://www.linkedin.com/jobs/video-ai-jobs": {
+      "id": "offer:web:https://www.linkedin.com/jobs/video-ai-jobs",
+      "title": "2,000+ Video Ai jobs in United States (113 new) - LinkedIn",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.linkedin.com/jobs/video-ai-jobs",
+      "budget": 100
+    },
+    "offer:web:https://icon.com/careers/ai-video-creator": {
+      "id": "offer:web:https://icon.com/careers/ai-video-creator",
+      "title": "AI Video Creator Job - Icon",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://icon.com/careers/ai-video-creator"
+    },
+    "offer:web:https://www.linkedin.com/jobs/creative.ai-jobs-worldwide": {
+      "id": "offer:web:https://www.linkedin.com/jobs/creative.ai-jobs-worldwide",
+      "title": "252 Creative.ai jobs in Worldwide - LinkedIn",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.linkedin.com/jobs/creative.ai-jobs-worldwide"
+    },
+    "offer:web:https://www.reddit.com/r/careerguidance/comments/1cesh5h/are_there_any_creative_jobs_that_are_mostly/": {
+      "id": "offer:web:https://www.reddit.com/r/careerguidance/comments/1cesh5h/are_there_any_creative_jobs_that_are_mostly/",
+      "title": "Are there any CREATIVE jobs that are mostly future proof/immune to ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.reddit.com/r/careerguidance/comments/1cesh5h/are_there_any_creative_jobs_that_are_mostly/"
+    },
+    "offer:web:https://www.indeed.com/q-ai-creative-jobs.html": {
+      "id": "offer:web:https://www.indeed.com/q-ai-creative-jobs.html",
+      "title": "Ai Creative Jobs, Employment | Indeed",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.indeed.com/q-ai-creative-jobs.html",
+      "budget": 102
+    },
+    "offer:web:https://indiaai.gov.in/article/the-9-ai-driven-creative-jobs-will-dominate-the-market-soon": {
+      "id": "offer:web:https://indiaai.gov.in/article/the-9-ai-driven-creative-jobs-will-dominate-the-market-soon",
+      "title": "The 9 AI-Driven Creative Jobs Will Dominate the Market Soon!",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://indiaai.gov.in/article/the-9-ai-driven-creative-jobs-will-dominate-the-market-soon"
+    },
+    "offer:web:https://www.roberthalf.com/us/en/insights/career-development/how-generative-ai-is-changing-creative-careers": {
+      "id": "offer:web:https://www.roberthalf.com/us/en/insights/career-development/how-generative-ai-is-changing-creative-careers",
+      "title": "How Generative AI is Changing Creative Careers - Robert Half",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.roberthalf.com/us/en/insights/career-development/how-generative-ai-is-changing-creative-careers"
+    },
+    "offer:web:https://theconversation.com/is-ai-coming-for-your-creative-job-maybe-not-with-some-human-intervention-252796": {
+      "id": "offer:web:https://theconversation.com/is-ai-coming-for-your-creative-job-maybe-not-with-some-human-intervention-252796",
+      "title": "Is AI coming for your creative job? Maybe not – with some human ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://theconversation.com/is-ai-coming-for-your-creative-job-maybe-not-with-some-human-intervention-252796"
+    },
+    "offer:web:https://www.indeed.com/q-ai-image-creator-jobs.html": {
+      "id": "offer:web:https://www.indeed.com/q-ai-image-creator-jobs.html",
+      "title": "Ai Image Creator Jobs, Employment | Indeed",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.indeed.com/q-ai-image-creator-jobs.html",
+      "budget": 110
+    },
+    "offer:web:https://www.getonbrd.com/jobs-AI%20Image%20Generation": {
+      "id": "offer:web:https://www.getonbrd.com/jobs-AI%20Image%20Generation",
+      "title": "Ai image generation jobs | Get on Board",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.getonbrd.com/jobs-AI%20Image%20Generation"
+    },
+    "offer:web:https://www.vollna.com/freelance-ai-image-generation-jobs": {
+      "id": "offer:web:https://www.vollna.com/freelance-ai-image-generation-jobs",
+      "title": "AI Image Generation Freelance Projects - Vollna",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.vollna.com/freelance-ai-image-generation-jobs",
+      "budget": 490
+    },
+    "offer:web:https://www.indeed.com/q-ai-image-l-remote-jobs.html": {
+      "id": "offer:web:https://www.indeed.com/q-ai-image-l-remote-jobs.html",
+      "title": "Ai Image jobs in Remote - Indeed",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.indeed.com/q-ai-image-l-remote-jobs.html"
+    },
+    "offer:web:https://www.reddit.com/r/singularity/comments/17ocoy1/ai_image_generators_and_artist_entry_jobs/": {
+      "id": "offer:web:https://www.reddit.com/r/singularity/comments/17ocoy1/ai_image_generators_and_artist_entry_jobs/",
+      "title": "AI image generators and Artist entry jobs. : r/singularity - Reddit",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.reddit.com/r/singularity/comments/17ocoy1/ai_image_generators_and_artist_entry_jobs/",
+      "budget": 500
+    },
+    "offer:web:https://www.indeed.com/q-generative-ai-video-jobs.html": {
+      "id": "offer:web:https://www.indeed.com/q-generative-ai-video-jobs.html",
+      "title": "Generative Ai Video Jobs, Employment - Indeed",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.indeed.com/q-generative-ai-video-jobs.html",
+      "budget": 115
+    },
+    "offer:web:https://popcorngrowth.recruitee.com/o/gen-ai-video-editor?lang=en": {
+      "id": "offer:web:https://popcorngrowth.recruitee.com/o/gen-ai-video-editor?lang=en",
+      "title": "Gen AI Video Editor - Popcorn Growth",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://popcorngrowth.recruitee.com/o/gen-ai-video-editor?lang=en"
+    },
+    "offer:web:https://www.linkedin.com/company/midjourney": {
+      "id": "offer:web:https://www.linkedin.com/company/midjourney",
+      "title": "Midjourney - LinkedIn",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.linkedin.com/company/midjourney"
+    },
+    "offer:web:https://www.indeed.com/q-midjourney-l-remote-jobs.html": {
+      "id": "offer:web:https://www.indeed.com/q-midjourney-l-remote-jobs.html",
+      "title": "midjourney jobs in remote - Indeed",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.indeed.com/q-midjourney-l-remote-jobs.html",
+      "budget": 105
+    },
+    "offer:web:https://himalayas.app/jobs/midjourney": {
+      "id": "offer:web:https://himalayas.app/jobs/midjourney",
+      "title": "Remote Midjourney Jobs - Himalayas.app",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://himalayas.app/jobs/midjourney"
+    },
+    "offer:web:https://www.levels.fyi/companies/midjourney": {
+      "id": "offer:web:https://www.levels.fyi/companies/midjourney",
+      "title": "Midjourney Careers - Levels.fyi",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.levels.fyi/companies/midjourney"
+    },
+    "offer:web:https://www.reddit.com/r/StableDiffusion/comments/10x4e1m/ai_stable_diffusion_career_jobs/": {
+      "id": "offer:web:https://www.reddit.com/r/StableDiffusion/comments/10x4e1m/ai_stable_diffusion_career_jobs/",
+      "title": "AI / stable diffusion career jobs? : r/StableDiffusion - Reddit",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/10x4e1m/ai_stable_diffusion_career_jobs/"
+    },
+    "offer:web:https://stability.ai/careers": {
+      "id": "offer:web:https://stability.ai/careers",
+      "title": "Stability AI Careers: Join Our Team of Innovators",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://stability.ai/careers"
+    },
+    "offer:web:https://www.comfy.org/careers": {
+      "id": "offer:web:https://www.comfy.org/careers",
+      "title": "Careers - ComfyUI | Generate video, images, 3D, audio with AI",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.comfy.org/careers"
+    },
+    "offer:web:https://www.linkedin.com/company/comfyui": {
+      "id": "offer:web:https://www.linkedin.com/company/comfyui",
+      "title": "ComfyUI - LinkedIn",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.linkedin.com/company/comfyui"
+    },
+    "offer:web:https://www.reddit.com/r/comfyui/comments/1cf19cg/is_comfyui_dev_a_new_gen_ai_job_position/": {
+      "id": "offer:web:https://www.reddit.com/r/comfyui/comments/1cf19cg/is_comfyui_dev_a_new_gen_ai_job_position/",
+      "title": "Is ComfyUI dev a new Gen AI job position? - Reddit",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.reddit.com/r/comfyui/comments/1cf19cg/is_comfyui_dev_a_new_gen_ai_job_position/"
+    },
+    "offer:web:https://job.zip/jobs/comfyui": {
+      "id": "offer:web:https://job.zip/jobs/comfyui",
+      "title": "ComfyUI Jobs - Job.zip",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://job.zip/jobs/comfyui"
+    },
+    "offer:web:https://www.freelancer.com/job-search/comfyui/": {
+      "id": "offer:web:https://www.freelancer.com/job-search/comfyui/",
+      "title": "Comfyui Jobs, Employment - Freelancer",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.freelancer.com/job-search/comfyui/",
+      "budget": 124
+    },
+    "offer:web:https://careers.superside.com/jobs/creative-motion-design": {
+      "id": "offer:web:https://careers.superside.com/jobs/creative-motion-design",
+      "title": "Creative (Motion Design) - Superside",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://careers.superside.com/jobs/creative-motion-design"
+    },
+    "offer:web:https://playrix.com/job/open/animation-vfx/ai-motion-designer": {
+      "id": "offer:web:https://playrix.com/job/open/animation-vfx/ai-motion-designer",
+      "title": "AI Motion Designer - Playrix",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://playrix.com/job/open/animation-vfx/ai-motion-designer"
+    },
+    "offer:web:https://web3.career/motion-designer-jobs": {
+      "id": "offer:web:https://web3.career/motion-designer-jobs",
+      "title": "Motion Designer Jobs in Web3 - Sep 2025",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://web3.career/motion-designer-jobs",
+      "budget": 112
+    },
+    "offer:web:https://www.youtube.com/watch?v=Hee2BdbEtIs": {
+      "id": "offer:web:https://www.youtube.com/watch?v=Hee2BdbEtIs",
+      "title": "AI is here. Future-proof your motion design career! - YouTube",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.youtube.com/watch?v=Hee2BdbEtIs"
+    },
+    "offer:web:https://www.mediabistro.com/wp-content/uploads/freelancers/2051183/68b8920ae02651.47999936.pdf": {
+      "id": "offer:web:https://www.mediabistro.com/wp-content/uploads/freelancers/2051183/68b8920ae02651.47999936.pdf",
+      "title": "Takeover or Transformation? How AI Is Reshaping Jobs, ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/wp-content/uploads/freelancers/2051183/68b8920ae02651.47999936.pdf"
+    },
+    "offer:web:https://www.mediabistro.com/climb-the-ladder/creative-job-security-in-the-age-of-ai-art/": {
+      "id": "offer:web:https://www.mediabistro.com/climb-the-ladder/creative-job-security-in-the-age-of-ai-art/",
+      "title": "Creative job security in the age of ai art",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/climb-the-ladder/creative-job-security-in-the-age-of-ai-art/"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1505597314-software-engineer-ai-studio-salt-lake-city-usa-job-at-clutch-canada-in-salt": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1505597314-software-engineer-ai-studio-salt-lake-city-usa-job-at-clutch-canada-in-salt",
+      "title": "Software Engineer, AI Studio - Salt Lake City, USA Job at ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1505597314-software-engineer-ai-studio-salt-lake-city-usa-job-at-clutch-canada-in-salt",
+      "budget": 140
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1547793425-telus-digital-ai-data-solutions-is-hiring-media-search-analyst-in-layton": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1547793425-telus-digital-ai-data-solutions-is-hiring-media-search-analyst-in-layton",
+      "title": "Media-Search-Analyst in Layton at TELUS Digital AI Data ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1547793425-telus-digital-ai-data-solutions-is-hiring-media-search-analyst-in-layton"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1561604810-ai-research-scientist-library-faculty-tenure-track": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1561604810-ai-research-scientist-library-faculty-tenure-track",
+      "title": "AI Research Scientist (Library Faculty-Tenure-Track)",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1561604810-ai-research-scientist-library-faculty-tenure-track",
+      "budget": 126
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1550009061-social-media-specialist-ai-ml-focus-contract": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1550009061-social-media-specialist-ai-ml-focus-contract",
+      "title": "Social Media Specialist (AI/ML Focus) (Contract)",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1550009061-social-media-specialist-ai-ml-focus-contract"
+    },
+    "offer:web:https://jobs.workable.com/company/v1jF5Nex8VWkceAHKRMkHd/jobs-at-insite-ai": {
+      "id": "offer:web:https://jobs.workable.com/company/v1jF5Nex8VWkceAHKRMkHd/jobs-at-insite-ai",
+      "title": "Insite AI",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/v1jF5Nex8VWkceAHKRMkHd/jobs-at-insite-ai"
+    },
+    "offer:web:https://jobs.workable.com/view/bNWG9BKwT6mQdAhSbgfYi9/hybrid-llm-engineer---web-platform-ai-agent-(6-month-contract)-in-toronto-at-pixomondo": {
+      "id": "offer:web:https://jobs.workable.com/view/bNWG9BKwT6mQdAhSbgfYi9/hybrid-llm-engineer---web-platform-ai-agent-(6-month-contract)-in-toronto-at-pixomondo",
+      "title": "LLM Engineer - Web Platform AI Agent (6-month Contract)",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/bNWG9BKwT6mQdAhSbgfYi9/hybrid-llm-engineer---web-platform-ai-agent-(6-month-contract)-in-toronto-at-pixomondo"
+    },
+    "offer:web:https://jobs.workable.com/view/ifVusa8K7goY8YFjThST6q/ai---research-associate-(prompts)-in-katowice-at-keywords-studios": {
+      "id": "offer:web:https://jobs.workable.com/view/ifVusa8K7goY8YFjThST6q/ai---research-associate-(prompts)-in-katowice-at-keywords-studios",
+      "title": "AI - Research Associate (Prompts) | Keywords Studios",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/ifVusa8K7goY8YFjThST6q/ai---research-associate-(prompts)-in-katowice-at-keywords-studios"
+    },
+    "offer:web:https://jobs.workable.com/company/f4NUVGY4kWDYjjUrrSJWce/jobs-at-session-ai": {
+      "id": "offer:web:https://jobs.workable.com/company/f4NUVGY4kWDYjjUrrSJWce/jobs-at-session-ai",
+      "title": "Session AI | Jobs By Workable",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/f4NUVGY4kWDYjjUrrSJWce/jobs-at-session-ai"
+    },
+    "offer:web:https://jobs.workable.com/company/pDbCP6yE64pjYxQPACBgsG/jobs-at-synthesis-ai": {
+      "id": "offer:web:https://jobs.workable.com/company/pDbCP6yE64pjYxQPACBgsG/jobs-at-synthesis-ai",
+      "title": "Synthesis AI",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/pDbCP6yE64pjYxQPACBgsG/jobs-at-synthesis-ai"
+    },
+    "offer:web:https://jobs.workable.com/company/mnSj7G6E4hQ56zZqrawcva/jobs-at-signal-ai": {
+      "id": "offer:web:https://jobs.workable.com/company/mnSj7G6E4hQ56zZqrawcva/jobs-at-signal-ai",
+      "title": "Signal AI | Jobs By Workable",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/mnSj7G6E4hQ56zZqrawcva/jobs-at-signal-ai"
+    },
+    "offer:web:https://jobs.workable.com/company/hPggTkqobeDcyhGFZPoe8b/jobs-at-astoria-ai": {
+      "id": "offer:web:https://jobs.workable.com/company/hPggTkqobeDcyhGFZPoe8b/jobs-at-astoria-ai",
+      "title": "Astoria AI | Jobs By Workable",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/hPggTkqobeDcyhGFZPoe8b/jobs-at-astoria-ai"
+    },
+    "offer:web:https://jobs.workable.com/company/3or1VdNmWnSovA9yvQPmaz/jobs-at-iv.ai": {
+      "id": "offer:web:https://jobs.workable.com/company/3or1VdNmWnSovA9yvQPmaz/jobs-at-iv.ai",
+      "title": "IV.AI | Jobs By Workable",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/3or1VdNmWnSovA9yvQPmaz/jobs-at-iv.ai"
+    },
+    "offer:web:https://support.greenhouse.io/hc/en-us/articles/33043749845403-Greenhouse-AI-features": {
+      "id": "offer:web:https://support.greenhouse.io/hc/en-us/articles/33043749845403-Greenhouse-AI-features",
+      "title": "Greenhouse AI features",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://support.greenhouse.io/hc/en-us/articles/33043749845403-Greenhouse-AI-features"
+    },
+    "offer:web:https://www.greenhouse.io/content-topic/ai-automation": {
+      "id": "offer:web:https://www.greenhouse.io/content-topic/ai-automation",
+      "title": "AI and automation",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.greenhouse.io/content-topic/ai-automation"
+    },
+    "offer:web:https://boards.greenhouse.io/inflectionai": {
+      "id": "offer:web:https://boards.greenhouse.io/inflectionai",
+      "title": "Inflection AI | About",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://boards.greenhouse.io/inflectionai"
+    },
+    "offer:web:https://support.greenhouse.io/hc/en-us/articles/29122364864539-AI-Screened-integration": {
+      "id": "offer:web:https://support.greenhouse.io/hc/en-us/articles/29122364864539-AI-Screened-integration",
+      "title": "AI Screened integration",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://support.greenhouse.io/hc/en-us/articles/29122364864539-AI-Screened-integration"
+    },
+    "offer:web:https://boards.greenhouse.io/observeai": {
+      "id": "offer:web:https://boards.greenhouse.io/observeai",
+      "title": "Careers",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://boards.greenhouse.io/observeai"
+    },
+    "offer:web:https://job-boards.greenhouse.io/c3iot": {
+      "id": "offer:web:https://job-boards.greenhouse.io/c3iot",
+      "title": "Career Opportunities: Work with Us",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://job-boards.greenhouse.io/c3iot"
+    },
+    "offer:web:https://learn.greenhouse.io/page/ai-powered-hiring": {
+      "id": "offer:web:https://learn.greenhouse.io/page/ai-powered-hiring",
+      "title": "AI-powered hiring",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://learn.greenhouse.io/page/ai-powered-hiring"
+    },
+    "offer:web:https://boards.greenhouse.io/thoughtful": {
+      "id": "offer:web:https://boards.greenhouse.io/thoughtful",
+      "title": "Careers",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://boards.greenhouse.io/thoughtful"
+    },
+    "offer:web:https://www.lever.co/ai-interview-companion/": {
+      "id": "offer:web:https://www.lever.co/ai-interview-companion/",
+      "title": "AI Interview Companion | Speed Up Hiring with Lever's ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.lever.co/ai-interview-companion/"
+    },
+    "offer:web:https://help.lever.co/hc/en-us/articles/21614057853341-Enabling-and-using-the-AI-Screened-integration": {
+      "id": "offer:web:https://help.lever.co/hc/en-us/articles/21614057853341-Enabling-and-using-the-AI-Screened-integration",
+      "title": "Enabling and using the AI Screened integration",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://help.lever.co/hc/en-us/articles/21614057853341-Enabling-and-using-the-AI-Screened-integration"
+    },
+    "offer:web:https://www.lever.co/resources/ai-in-recruiting-practical-use-cases-to-be-more-efficient/": {
+      "id": "offer:web:https://www.lever.co/resources/ai-in-recruiting-practical-use-cases-to-be-more-efficient/",
+      "title": "AI in Recruiting: Practical Use-Cases to Be More Efficient",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.lever.co/resources/ai-in-recruiting-practical-use-cases-to-be-more-efficient/"
+    },
+    "offer:web:https://help.lever.co/hc/en-us/articles/28234792927901-Interview-AI-Summary-AI-Interview-Companion": {
+      "id": "offer:web:https://help.lever.co/hc/en-us/articles/28234792927901-Interview-AI-Summary-AI-Interview-Companion",
+      "title": "Interview + AI Summary (Complementary AI ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://help.lever.co/hc/en-us/articles/28234792927901-Interview-AI-Summary-AI-Interview-Companion"
+    },
+    "offer:web:https://www.lever.co/levers-ai-innovations-are-here/": {
+      "id": "offer:web:https://www.lever.co/levers-ai-innovations-are-here/",
+      "title": "Smarter, Faster, Fairer: Lever's AI Innovations Are Here",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.lever.co/levers-ai-innovations-are-here/"
+    },
+    "offer:web:https://www.lever.co/blog/how-modern-candidates-use-ai-and-what-it-means-for-ta-pros/": {
+      "id": "offer:web:https://www.lever.co/blog/how-modern-candidates-use-ai-and-what-it-means-for-ta-pros/",
+      "title": "How Modern Candidates Use AI (And What It Means for TA ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.lever.co/blog/how-modern-candidates-use-ai-and-what-it-means-for-ta-pros/"
+    },
+    "offer:web:https://pages.lever.co/rs/659-JST-226/images/Employ-AI-in-Hiring-Perspective-from-a-Talent-Acquisition-Leader.pdf?version=0": {
+      "id": "offer:web:https://pages.lever.co/rs/659-JST-226/images/Employ-AI-in-Hiring-Perspective-from-a-Talent-Acquisition-Leader.pdf?version=0",
+      "title": "AI in Hiring: Perspective from a Talent Acquisition Leader",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://pages.lever.co/rs/659-JST-226/images/Employ-AI-in-Hiring-Perspective-from-a-Talent-Acquisition-Leader.pdf?version=0"
+    },
+    "offer:web:https://help.lever.co/hc/en-us/articles/28081525270685-Talent-Fit-AI-Brief": {
+      "id": "offer:web:https://help.lever.co/hc/en-us/articles/28081525270685-Talent-Fit-AI-Brief",
+      "title": "Talent Fit AI Brief",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://help.lever.co/hc/en-us/articles/28081525270685-Talent-Fit-AI-Brief"
+    },
+    "offer:web:https://aiartistjobs.co/jobs/ai-artist-17": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/ai-artist-17",
+      "title": "\"S\" entertainment - AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-artist-17"
+    },
+    "offer:web:https://aiartistjobs.co/jobs/location/remote": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/location/remote",
+      "title": "Remote AI Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/location/remote",
+      "budget": 150
+    },
+    "offer:web:https://aiartistjobs.co/jobs/ai-video-creator-3": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/ai-video-creator-3",
+      "title": "AI Video Creator at TRIO HUB | AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-video-creator-3"
+    },
+    "offer:web:https://aiartistjobs.co/jobs/ai-animator-2": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/ai-animator-2",
+      "title": "AI Animator at Play Media | AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-animator-2"
+    },
+    "offer:web:https://aiartistjobs.co/jobs/ai-artist-15": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/ai-artist-15",
+      "title": "Yarian Productions - AI Artist Jobs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-artist-15"
+    },
+    "offer:web:https://aiartistjobs.co/jobs/locations": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/locations",
+      "title": "AI Jobs by Location",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/locations"
+    },
+    "offer:web:https://aiartistjobs.co/jobs/ai-storyboard-artist": {
+      "id": "offer:web:https://aiartistjobs.co/jobs/ai-storyboard-artist",
+      "title": "AI Storyboard Artist at Melies to Spielberg Projects",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://aiartistjobs.co/jobs/ai-storyboard-artist"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1591795597-hiveco-is-hiring-senior-ai-ux-designer-in-toronto": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1591795597-hiveco-is-hiring-senior-ai-ux-designer-in-toronto",
+      "title": "hive.co is hiring: Senior AI UX Designer in Toronto",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1591795597-hiveco-is-hiring-senior-ai-ux-designer-in-toronto"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1580251717-ai-product-designer-gemini-app-ux": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1580251717-ai-product-designer-gemini-app-ux",
+      "title": "AI Product Designer, Gemini App UX at Google DeepMind",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1580251717-ai-product-designer-gemini-app-ux",
+      "budget": 224
+    },
+    "offer:web:https://www.mediabistro.com/jobs/732799407-ai-designer-animator-av-culver-city-ca-job-at-senior-interior-designer-in-cu": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/732799407-ai-designer-animator-av-culver-city-ca-job-at-senior-interior-designer-in-cu",
+      "title": "AI Designer / Animator, AV Culver City, CA Job at Senior ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/732799407-ai-designer-animator-av-culver-city-ca-job-at-senior-interior-designer-in-cu",
+      "budget": 100
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1594058291-ux-product-designer-ai-design-experience": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1594058291-ux-product-designer-ai-design-experience",
+      "title": "UX Product Designer, AI Design Experience at TEKsystems",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1594058291-ux-product-designer-ai-design-experience"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1377713092-ai-designer-job-at-24-seven-talent-in-los-angeles": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1377713092-ai-designer-job-at-24-seven-talent-in-los-angeles",
+      "title": "24 Seven Talent is hiring: AI Designer in Los Angeles",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1377713092-ai-designer-job-at-24-seven-talent-in-los-angeles"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1600046504-ai-ux-designer": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1600046504-ai-ux-designer",
+      "title": "AI UX Designer at Insight Global Job",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1600046504-ai-ux-designer"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1378339726-ai-creative-artist-job-at-resourceful-talent-group-in-new-york": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1378339726-ai-creative-artist-job-at-resourceful-talent-group-in-new-york",
+      "title": "AI Creative Artist Job at Resourceful Talent Group in New ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1378339726-ai-creative-artist-job-at-resourceful-talent-group-in-new-york",
+      "budget": 130
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1552185901-contract-graphic-designer-ai-creative": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1552185901-contract-graphic-designer-ai-creative",
+      "title": "Contract Graphic Designer AI Creative",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1552185901-contract-graphic-designer-ai-creative"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1540476618-1000heads-is-hiring-gen-ai-creative-motion-design-background-in-new-york": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1540476618-1000heads-is-hiring-gen-ai-creative-motion-design-background-in-new-york",
+      "title": "Gen AI Creative (Motion Design Background) in New York ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1540476618-1000heads-is-hiring-gen-ai-creative-motion-design-background-in-new-york",
+      "budget": 100
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1547719202-red-antler-is-hiring-ai-creative-lead-in-new-york": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1547719202-red-antler-is-hiring-ai-creative-lead-in-new-york",
+      "title": "Red Antler is hiring: AI Creative Lead in New York",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1547719202-red-antler-is-hiring-ai-creative-lead-in-new-york"
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1545380141-ecom-ai-video-editor-direct-response-marketing-high-growth-dtc-brand": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1545380141-ecom-ai-video-editor-direct-response-marketing-high-growth-dtc-brand",
+      "title": "eCom AI Video Editor (Direct-Response Marketing)",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1545380141-ecom-ai-video-editor-direct-response-marketing-high-growth-dtc-brand",
+      "budget": 100
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1510806148-lavendo-is-hiring-founding-account-executive-ai-video-production-remote-us": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1510806148-lavendo-is-hiring-founding-account-executive-ai-video-production-remote-us",
+      "title": "Lavendo is hiring: Founding Account Executive (AI Video ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1510806148-lavendo-is-hiring-founding-account-executive-ai-video-production-remote-us",
+      "budget": 200
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1512575632-ai-video-creator-and-automation-engineer-remote": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1512575632-ai-video-creator-and-automation-engineer-remote",
+      "title": "AI Video Creator & Automation Engineer (Remote)",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1512575632-ai-video-creator-and-automation-engineer-remote",
+      "budget": 150
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1551612719-salesforce-studios-lead-motion-graphics-editor-and-generative-ai-video-artist-sp": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1551612719-salesforce-studios-lead-motion-graphics-editor-and-generative-ai-video-artist-sp",
+      "title": "Salesforce Studios Lead Motion Graphics Editor and ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1551612719-salesforce-studios-lead-motion-graphics-editor-and-generative-ai-video-artist-sp",
+      "budget": 127
+    },
+    "offer:web:https://www.mediabistro.com/jobs/1578988763-video-ai-engineer": {
+      "id": "offer:web:https://www.mediabistro.com/jobs/1578988763-video-ai-engineer",
+      "title": "Video AI Engineer at Zoom Job",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://www.mediabistro.com/jobs/1578988763-video-ai-engineer"
+    },
+    "offer:web:https://jobs.workable.com/view/ar9F2MXHTX8DWjg9CV51eu/hybrid-ai-artist---industrial-color-in-new-york-at-cocreativ": {
+      "id": "offer:web:https://jobs.workable.com/view/ar9F2MXHTX8DWjg9CV51eu/hybrid-ai-artist---industrial-color-in-new-york-at-cocreativ",
+      "title": "AI Artist - Industrial Color | CoCreativ",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/ar9F2MXHTX8DWjg9CV51eu/hybrid-ai-artist---industrial-color-in-new-york-at-cocreativ"
+    },
+    "offer:web:https://jobs.workable.com/view/gS5bmcnoQspemkachqRbgD/hybrid-generative-ai-production-artist-in-los-angeles-at-space150": {
+      "id": "offer:web:https://jobs.workable.com/view/gS5bmcnoQspemkachqRbgD/hybrid-generative-ai-production-artist-in-los-angeles-at-space150",
+      "title": "Generative AI Production Artist | space150",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/gS5bmcnoQspemkachqRbgD/hybrid-generative-ai-production-artist-in-los-angeles-at-space150"
+    },
+    "offer:web:https://jobs.workable.com/company/dy9M1BLvt2czo3cqfqwCQM/jobs-at-flawless-ai": {
+      "id": "offer:web:https://jobs.workable.com/company/dy9M1BLvt2czo3cqfqwCQM/jobs-at-flawless-ai",
+      "title": "Flawless AI",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/dy9M1BLvt2czo3cqfqwCQM/jobs-at-flawless-ai"
+    },
+    "offer:web:https://jobs.workable.com/view/wya9U6Ai6cWxfw1GhwHxEv/hybrid-3d-artist%2C-ai-native-outsourcing-studio-(mexico)-in-granada-at-assethub": {
+      "id": "offer:web:https://jobs.workable.com/view/wya9U6Ai6cWxfw1GhwHxEv/hybrid-3d-artist%2C-ai-native-outsourcing-studio-(mexico)-in-granada-at-assethub",
+      "title": "3D artist, AI-native outsourcing studio (Mexico) | AssetHub",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/wya9U6Ai6cWxfw1GhwHxEv/hybrid-3d-artist%2C-ai-native-outsourcing-studio-(mexico)-in-granada-at-assethub"
+    },
+    "offer:web:https://jobs.workable.com/view/vi8pNcxEcTeTr6jFCSY1iC/remote-artist-resource-manager-in-united-states-at-secret-level": {
+      "id": "offer:web:https://jobs.workable.com/view/vi8pNcxEcTeTr6jFCSY1iC/remote-artist-resource-manager-in-united-states-at-secret-level",
+      "title": "Artist Resource Manager | Secret Level",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/vi8pNcxEcTeTr6jFCSY1iC/remote-artist-resource-manager-in-united-states-at-secret-level"
+    },
+    "offer:web:https://jobs.workable.com/view/4dbiRdsEs29DYqmkvHfchy/remote-ai-video-creator-(intern)-in-berlin-at-melotech": {
+      "id": "offer:web:https://jobs.workable.com/view/4dbiRdsEs29DYqmkvHfchy/remote-ai-video-creator-(intern)-in-berlin-at-melotech",
+      "title": "AI Video Creator (Intern) | Melotech",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/4dbiRdsEs29DYqmkvHfchy/remote-ai-video-creator-(intern)-in-berlin-at-melotech"
+    },
+    "offer:web:https://jobs.workable.com/company/9YvqMRps8ThdX4tvZApRxS/jobs-at-assethub": {
+      "id": "offer:web:https://jobs.workable.com/company/9YvqMRps8ThdX4tvZApRxS/jobs-at-assethub",
+      "title": "AssetHub | Jobs By Workable",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/company/9YvqMRps8ThdX4tvZApRxS/jobs-at-assethub"
+    },
+    "offer:web:https://jobs.workable.com/view/6yKGBwdcND1ZeH9xJTSW3z/ai-designer-%7C-north-america-%7C-canada-%7C-europe-%7C-fully-remote-in-united-states-at-escape-velocity-entertainment-inc": {
+      "id": "offer:web:https://jobs.workable.com/view/6yKGBwdcND1ZeH9xJTSW3z/ai-designer-%7C-north-america-%7C-canada-%7C-europe-%7C-fully-remote-in-united-states-at-escape-velocity-entertainment-inc",
+      "title": "AI Designer | North America | Canada | Europe | Fully ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/6yKGBwdcND1ZeH9xJTSW3z/ai-designer-%7C-north-america-%7C-canada-%7C-europe-%7C-fully-remote-in-united-states-at-escape-velocity-entertainment-inc"
+    },
+    "offer:web:https://jobs.workable.com/view/ka9xRENLVxSrodS76jttXQ/product-designer-in-london-at-luminance": {
+      "id": "offer:web:https://jobs.workable.com/view/ka9xRENLVxSrodS76jttXQ/product-designer-in-london-at-luminance",
+      "title": "Product Designer | Luminance",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/ka9xRENLVxSrodS76jttXQ/product-designer-in-london-at-luminance"
+    },
+    "offer:web:https://jobs.workable.com/view/nuGiDnwmkSSRShMo9XKoib/remote-ai-graphic-designer-in-philippines-at-hire-overseas": {
+      "id": "offer:web:https://jobs.workable.com/view/nuGiDnwmkSSRShMo9XKoib/remote-ai-graphic-designer-in-philippines-at-hire-overseas",
+      "title": "AI Graphic Designer | Hire Overseas",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/nuGiDnwmkSSRShMo9XKoib/remote-ai-graphic-designer-in-philippines-at-hire-overseas"
+    },
+    "offer:web:https://jobs.workable.com/view/gBfq6QaNb6RUsXfp8SZDYx/hybrid-senior-product-designer---ai-in-london-at-opus-2": {
+      "id": "offer:web:https://jobs.workable.com/view/gBfq6QaNb6RUsXfp8SZDYx/hybrid-senior-product-designer---ai-in-london-at-opus-2",
+      "title": "Senior Product Designer - AI | Opus 2",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/gBfq6QaNb6RUsXfp8SZDYx/hybrid-senior-product-designer---ai-in-london-at-opus-2"
+    },
+    "offer:web:https://jobs.workable.com/view/8ZqvbepbmmoTzFqoscTaH2/ai-creative-designer-%26-motion-specialist-in-riyadh-at-supertech-group": {
+      "id": "offer:web:https://jobs.workable.com/view/8ZqvbepbmmoTzFqoscTaH2/ai-creative-designer-%26-motion-specialist-in-riyadh-at-supertech-group",
+      "title": "AI Creative Designer & Motion Specialist | Supertech Group",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/8ZqvbepbmmoTzFqoscTaH2/ai-creative-designer-%26-motion-specialist-in-riyadh-at-supertech-group"
+    },
+    "offer:web:https://jobs.workable.com/view/gxybGLyXw4futjDWjHsaKF/remote-senior-product-designer---crewai-enterprise-in-united-states-at-crewai": {
+      "id": "offer:web:https://jobs.workable.com/view/gxybGLyXw4futjDWjHsaKF/remote-senior-product-designer---crewai-enterprise-in-united-states-at-crewai",
+      "title": "Senior Product Designer - CrewAI Enterprise",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/gxybGLyXw4futjDWjHsaKF/remote-senior-product-designer---crewai-enterprise-in-united-states-at-crewai"
+    },
+    "offer:web:https://jobs.workable.com/view/j5iyUs1ytNhetuPwxBwsiZ/remote-lead-ux-designer%2C-scientific-ai-in-boston-at-tetrascience": {
+      "id": "offer:web:https://jobs.workable.com/view/j5iyUs1ytNhetuPwxBwsiZ/remote-lead-ux-designer%2C-scientific-ai-in-boston-at-tetrascience",
+      "title": "Lead UX Designer, Scientific AI | TetraScience",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/j5iyUs1ytNhetuPwxBwsiZ/remote-lead-ux-designer%2C-scientific-ai-in-boston-at-tetrascience"
+    },
+    "offer:web:https://jobs.workable.com/view/hoa83X9uyMXJAN61cfmcja/agent-experience-designer-(remote---us)-in-united-states-at-jobgether": {
+      "id": "offer:web:https://jobs.workable.com/view/hoa83X9uyMXJAN61cfmcja/agent-experience-designer-(remote---us)-in-united-states-at-jobgether",
+      "title": "Agent Experience Designer (Remote - US) | Jobgether",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/hoa83X9uyMXJAN61cfmcja/agent-experience-designer-(remote---us)-in-united-states-at-jobgether"
+    },
+    "offer:web:https://jobs.workable.com/view/f91pU41EgnJgyws6dFszdh/remote-ai-video-operator-%2F-editor-in-philippines-at-avanteph-staffing-and-consultancy-inc": {
+      "id": "offer:web:https://jobs.workable.com/view/f91pU41EgnJgyws6dFszdh/remote-ai-video-operator-%2F-editor-in-philippines-at-avanteph-staffing-and-consultancy-inc",
+      "title": "AI Video Operator / Editor | AvantePH Staffing and ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/f91pU41EgnJgyws6dFszdh/remote-ai-video-operator-%2F-editor-in-philippines-at-avanteph-staffing-and-consultancy-inc"
+    },
+    "offer:web:https://jobs.workable.com/view/uzAz2pJSqxuKwDYzYCmPBW/remote-ai-video-creator-in-berlin-at-melotech": {
+      "id": "offer:web:https://jobs.workable.com/view/uzAz2pJSqxuKwDYzYCmPBW/remote-ai-video-creator-in-berlin-at-melotech",
+      "title": "AI Video Creator | Melotech",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/uzAz2pJSqxuKwDYzYCmPBW/remote-ai-video-creator-in-berlin-at-melotech"
+    },
+    "offer:web:https://jobs.workable.com/view/mdSWC1Yvny5RevnwoYYfKt/video-content-ninja---podcast-%26-ai-video---full-time%2C-remote---south-america-in-colombia-at-scalesource": {
+      "id": "offer:web:https://jobs.workable.com/view/mdSWC1Yvny5RevnwoYYfKt/video-content-ninja---podcast-%26-ai-video---full-time%2C-remote---south-america-in-colombia-at-scalesource",
+      "title": "Podcast & AI Video - Full-Time, Remote - South America ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/mdSWC1Yvny5RevnwoYYfKt/video-content-ninja---podcast-%26-ai-video---full-time%2C-remote---south-america-in-colombia-at-scalesource"
+    },
+    "offer:web:https://jobs.workable.com/view/nNxuaTK5cfx2D91dK43npd/remote-ai-video-creation-specialist-in-philippines-at-remote-va": {
+      "id": "offer:web:https://jobs.workable.com/view/nNxuaTK5cfx2D91dK43npd/remote-ai-video-creation-specialist-in-philippines-at-remote-va",
+      "title": "AI Video Creation Specialist | Remote VA",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/nNxuaTK5cfx2D91dK43npd/remote-ai-video-creation-specialist-in-philippines-at-remote-va"
+    },
+    "offer:web:https://jobs.workable.com/view/bnGca1yowfrhzycdW1J8mz/remote-ai-video-editor-in-philippines-at-activate-talent": {
+      "id": "offer:web:https://jobs.workable.com/view/bnGca1yowfrhzycdW1J8mz/remote-ai-video-editor-in-philippines-at-activate-talent",
+      "title": "AI Video Editor | Activate Talent",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/bnGca1yowfrhzycdW1J8mz/remote-ai-video-editor-in-philippines-at-activate-talent"
+    },
+    "offer:web:https://jobs.workable.com/view/oitG5ooD2rEpwgvUtbB8kT/applied-ai-researcher---video-diffusion-in-san-francisco-at-mlabs": {
+      "id": "offer:web:https://jobs.workable.com/view/oitG5ooD2rEpwgvUtbB8kT/applied-ai-researcher---video-diffusion-in-san-francisco-at-mlabs",
+      "title": "Applied AI Researcher - Video Diffusion | MLabs",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/oitG5ooD2rEpwgvUtbB8kT/applied-ai-researcher---video-diffusion-in-san-francisco-at-mlabs"
+    },
+    "offer:web:https://jobs.workable.com/view/b3Pro5qiPHiUXaZF2nUQJH/motion%2Fvideo-designer-with-ai-driven-creativity-in-lagos-at-renmoney": {
+      "id": "offer:web:https://jobs.workable.com/view/b3Pro5qiPHiUXaZF2nUQJH/motion%2Fvideo-designer-with-ai-driven-creativity-in-lagos-at-renmoney",
+      "title": "Motion/Video Designer With Ai-Driven Creativity | Renmoney",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "ai"
+      ],
+      "url": "https://jobs.workable.com/view/b3Pro5qiPHiUXaZF2nUQJH/motion%2Fvideo-designer-with-ai-driven-creativity-in-lagos-at-renmoney"
+    },
+    "offer:brand:https://job-boards.greenhouse.io/newsweek/jobs/4587311006": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/newsweek/jobs/4587311006",
+      "title": "Job Application for AI Visual Content Producer at Newsweek",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/newsweek/jobs/4587311006",
+      "createdAt": "2025-09-23T16:49:49.546Z",
+      "summary": "The ideal candidate will blend editorial instinct with technical ability in GenAI tools to craft videos, illustrations, data visualizations, and explainers.",
+      "score": 60,
+      "reasons": [
+        "Fashion/beauty",
+        "GenAI match",
+        "Uses enterprise ATS"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/truecaller/jobs/7242079": {
+      "id": "offer:brand:https://boards.greenhouse.io/truecaller/jobs/7242079",
+      "title": "Graphics Designer - AI Video Specialist at Truecaller",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/truecaller/jobs/7242079",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Familiarity with AI image generation and text to video platforms; Experience adapting AI generated content for social, web, and campaign use; Interest in ...",
+      "score": 60,
+      "reasons": [
+        "Fashion/beauty",
+        "GenAI match",
+        "Uses enterprise ATS"
+      ]
+    },
+    "offer:brand:https://zalando.wd3.myworkdayjobs.com/en-GB/ZalandoSiteWD/job/AI-Motion---Video-Expert--all-genders----Zalando-Fashion-Studios_2721397-1": {
+      "id": "offer:brand:https://zalando.wd3.myworkdayjobs.com/en-GB/ZalandoSiteWD/job/AI-Motion---Video-Expert--all-genders----Zalando-Fashion-Studios_2721397-1",
+      "title": "We'll tailor your experience - Myworkdayjobs.com",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://zalando.wd3.myworkdayjobs.com/en-GB/ZalandoSiteWD/job/AI-Motion---Video-Expert--all-genders----Zalando-Fashion-Studios_2721397-1",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "As our AI Video Editor, you'll contribute to shaping the next generation of fashion storytelling by integrating cutting-edge generative AI into ...",
+      "score": 60,
+      "reasons": [
+        "Fashion/beauty",
+        "GenAI match",
+        "Uses enterprise ATS"
+      ]
+    },
+    "offer:brand:https://www.smartrecruiters.com/HMGroup/744000073893320-h-m-sales-advisor": {
+      "id": "offer:brand:https://www.smartrecruiters.com/HMGroup/744000073893320-h-m-sales-advisor",
+      "title": "H&M Group H&M Sales Advisor",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://www.smartrecruiters.com/HMGroup/744000073893320-h-m-sales-advisor",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "As a Sales Advisor, you'll be passionate about fashion and everything we create in-store. Motivated by giving customers a great experience. You should also be ...",
+      "score": 53,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Brand prestige"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7227638": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7227638",
+      "title": "Job Application for GenAI Creative Director at Brandtech+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/oliverplus/jobs/7227638",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Be highly creative with a strong background in traditional (non AI) advertising. 8+ years of experience as creative director; Track record of delivering real ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/authenticbrandsgroup/jobs/5653900004": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/authenticbrandsgroup/jobs/5653900004",
+      "title": "Job Application for AI Art Director at Authentic Brands Group",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/authenticbrandsgroup/jobs/5653900004",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "AI Art Director · Support creative development from brief to final production · Translate brand vision into high-impact campaign concepts across channels · Support ...",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7227655": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7227655",
+      "title": "Job Application for GenAI Art Director at Brandtech+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/oliverplus/jobs/7227655",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "We're looking for a hands-on GenAI Art Director to shape and execute high-impact advertising content across multiple channels and formats by leveraging both ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7227632": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7227632",
+      "title": "Job Application for GenAI Creative Director at Brandtech+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/oliverplus/jobs/7227632",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Be highly creative with a strong background in traditional (non AI) advertising. 8+ years of experience as creative director; Track record of delivering real ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/cleoai/jobs/8015920002": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/cleoai/jobs/8015920002",
+      "title": "Job Application for Art Director at Cleo",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/cleoai/jobs/8015920002",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Excellent typography, layout, and composition skills. · Strength in concept development and campaign thinking. · Experience art directing photo and video shoots.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7157307": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/oliverplus/jobs/7157307",
+      "title": "Job Application for GenAI Video Lead at Brandtech+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/oliverplus/jobs/7157307",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Deep technical proficiency with video editing/motion graphics systems · Deep technical proficiency in image and video generative AI tools and workflows ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/heygen/jobs/4740422007": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/heygen/jobs/4740422007",
+      "title": "Job Application for Tech Lead, AI Video Agent at HeyGen",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/heygen/jobs/4740422007",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "You'll lead the development of our AI agent system for video generation - an intelligent assistant powered by large language models (LLMs) and multi-modal ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:http://job-boards.greenhouse.io/forbes/jobs/5615390004": {
+      "id": "offer:brand:http://job-boards.greenhouse.io/forbes/jobs/5615390004",
+      "title": "Job Application for Senior Digital Designer at Forbes",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "http://job-boards.greenhouse.io/forbes/jobs/5615390004",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Craft detailed and eﬀective prompts for AI image generation tools (e.g., Google Gemini AI, Getty AI and Adobe Fireﬂy) to produce desired visual outputs.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://job-boards.greenhouse.io/oliver/jobs/7204553": {
+      "id": "offer:brand:https://job-boards.greenhouse.io/oliver/jobs/7204553",
+      "title": "Art Director (Fashion/Luxury) - oliver",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://job-boards.greenhouse.io/oliver/jobs/7204553",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Our AI solutions enhance efficiency, spark creativity, and drive insightful decision-making, empowering our teams to produce innovative and impactful results.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/oliverplus/jobs/7058284": {
+      "id": "offer:brand:https://boards.greenhouse.io/oliverplus/jobs/7058284",
+      "title": "Job Application for GenAI Creative Director at OLIVER+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/oliverplus/jobs/7058284",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "As a GenAI Creative Director, you will need to master the latest GenAI models to uncover insights, write compelling copy, generate and edit photos and videos, ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/oliverplus/jobs/7227655": {
+      "id": "offer:brand:https://boards.greenhouse.io/oliverplus/jobs/7227655",
+      "title": "Job Application for GenAI Art Director at Brandtech+",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/oliverplus/jobs/7227655",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "You'll be trained on our proprietary AI platform, Pencil, and use this alongside other GenAI tools to produce creative solutions that stand out in the market.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/embed/job_app?token=6821503003": {
+      "id": "offer:brand:https://boards.greenhouse.io/embed/job_app?token=6821503003",
+      "title": "Job Application for Creative Director at Moloco",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/embed/job_app?token=6821503003",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "The role will lead creative development across all marketing initiatives including campaigns, events, social, digital programs, and other marketing projects.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/whop/jobs/4825616007": {
+      "id": "offer:brand:https://boards.greenhouse.io/whop/jobs/4825616007",
+      "title": "Senior Content Producer",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/whop/jobs/4825616007",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "You're at the cutting edge of AI video tools, have exceptional storytelling instincts, and understand what makes content pop on social media. You'll work ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/datadog/jobs/7123951": {
+      "id": "offer:brand:https://boards.greenhouse.io/datadog/jobs/7123951",
+      "title": "Senior Developer Advocate - Generative AI",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/datadog/jobs/7123951",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "With a focus on Generative AI (GenAI), this role will enable our community of engineers to build better, more observable, and more reliable AI-powered systems.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://boards.greenhouse.io/embed/job_app?token=8099270002": {
+      "id": "offer:brand:https://boards.greenhouse.io/embed/job_app?token=8099270002",
+      "title": "Associate Creative Director, Art Director/Designer",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://boards.greenhouse.io/embed/job_app?token=8099270002",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Knowledgeable in leveraging AI tools and platforms to enhance creative ideation, streamline workflows, and elevate execution ... Fashion, Finance, Fine Arts ...",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.lever.co/Complex/8affd5ca-d1dd-4f88-85f1-dd90fc71a4d9": {
+      "id": "offer:brand:https://jobs.lever.co/Complex/8affd5ca-d1dd-4f88-85f1-dd90fc71a4d9",
+      "title": "Art Director - Complex",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.lever.co/Complex/8affd5ca-d1dd-4f88-85f1-dd90fc71a4d9",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Experience and knowledge of AI tools like Krea, Invoke, Kling etc. a must; Proficiency designing for motion, print, and a variety of digital media ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.lever.co/elfbeauty/28e8d5ee-dd72-4714-8a05-9fe86e7db73e": {
+      "id": "offer:brand:https://jobs.lever.co/elfbeauty/28e8d5ee-dd72-4714-8a05-9fe86e7db73e",
+      "title": "e.l.f. Beauty - Sr. Art Director",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.lever.co/elfbeauty/28e8d5ee-dd72-4714-8a05-9fe86e7db73e",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "The Senior Art Director will drive design, art direction ... - Familiarity with emerging technologies (including AI) and how they can enhance creative processes.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.lever.co/topazlabs/9d225545-280a-4ba7-aefa-5d9d8c8c4e83": {
+      "id": "offer:brand:https://jobs.lever.co/topazlabs/9d225545-280a-4ba7-aefa-5d9d8c8c4e83",
+      "title": "Topaz Labs - Social Media Manager / video content creator",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.lever.co/topazlabs/9d225545-280a-4ba7-aefa-5d9d8c8c4e83",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Create, edit, and post original short-form videos around AI image/video tools; Speak directly to creators, designers, and enthusiasts using our products ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.lever.co/integrabeauty/5674daff-0aad-482b-beab-8695d8900d32": {
+      "id": "offer:brand:https://jobs.lever.co/integrabeauty/5674daff-0aad-482b-beab-8695d8900d32",
+      "title": "Integra Beauty - AI Innovation Lead – Marketing, Creative & ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.lever.co/integrabeauty/5674daff-0aad-482b-beab-8695d8900d32",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Technical fluency in LLMs, prompt engineering, APIs and AI workflows. Deep understanding of the generative AI landscape—text, image, audio, and video tools.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.lever.co/vestiairecollective/3898825a-7cdd-47db-9cdd-b0879681cc15": {
+      "id": "offer:brand:https://jobs.lever.co/vestiairecollective/3898825a-7cdd-47db-9cdd-b0879681cc15",
+      "title": "Vestiaire Collective - Lead Product Designer (Paris)",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.lever.co/vestiairecollective/3898825a-7cdd-47db-9cdd-b0879681cc15",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Our mission is to transform the fashion industry for a more sustainable future by empowering our community to promote the circular fashion movement.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://apply.workable.com/sleek-events/j/37357C60AF": {
+      "id": "offer:brand:https://apply.workable.com/sleek-events/j/37357C60AF",
+      "title": "Associate Creative Director - Sleek Events",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://apply.workable.com/sleek-events/j/37357C60AF",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Comfortable using AI generative software (Chat GPT, Midjourney or similar) is expected. Strong organisational skills and ability to manage multiple priorities ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://apply.workable.com/employment-hero/j/55967CBFDC": {
+      "id": "offer:brand:https://apply.workable.com/employment-hero/j/55967CBFDC",
+      "title": "Senior Motion Designer - Employment Hero",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://apply.workable.com/employment-hero/j/55967CBFDC",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "... Runway, and similar; Actively exploring AI platforms like Veo 3, Sora, Runway, or Pika as part of your creative process; A natural leader who enjoys mentoring ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.workable.com/view/8BdNxAABmxJusSoPnet8QT/hybrid-associate-creative-director-in-london-at-sleek-events": {
+      "id": "offer:brand:https://jobs.workable.com/view/8BdNxAABmxJusSoPnet8QT/hybrid-associate-creative-director-in-london-at-sleek-events",
+      "title": "Associate Creative Director | Sleek Events",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.workable.com/view/8BdNxAABmxJusSoPnet8QT/hybrid-associate-creative-director-in-london-at-sleek-events",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Comfortable using AI generative software (Chat GPT, Midjourney or similar) is expected. Strong organisational skills and ability to manage multiple priorities ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.workable.com/view/peBikLVE4YNefaFXS94hAB/remote-senior-motion-designer-in-australia-at-employment-hero": {
+      "id": "offer:brand:https://jobs.workable.com/view/peBikLVE4YNefaFXS94hAB/remote-senior-motion-designer-in-australia-at-employment-hero",
+      "title": "Senior Motion Designer | Employment Hero",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.workable.com/view/peBikLVE4YNefaFXS94hAB/remote-senior-motion-designer-in-australia-at-employment-hero",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "You're exploring GenAI tools like Veo3, Runway, Sora, Midjourney, Pika, or ElevenLabs. Not just to work faster, but to unlock new creative ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://rakuten.wd1.myworkdayjobs.com/en-US/Kobo/job/Creative-Director_1027713": {
+      "id": "offer:brand:https://rakuten.wd1.myworkdayjobs.com/en-US/Kobo/job/Creative-Director_1027713",
+      "title": "Creative Director - Myworkdayjobs.com",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://rakuten.wd1.myworkdayjobs.com/en-US/Kobo/job/Creative-Director_1027713",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Review creative performance metrics and translate insights into actionable improvements that elevate future campaigns and deepen customer engagement.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Director-of-Design--GenStudio_R160229": {
+      "id": "offer:brand:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Director-of-Design--GenStudio_R160229",
+      "title": "Director of Design, GenStudio",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Director-of-Design--GenStudio_R160229",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "You will lead a group of passionate and hard-working designer to define and develop new GenAI powered creative, marketing, automation, and ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://salesforce.wd12.myworkdayjobs.com/en-us/External_Career_Site/job/California---San-Francisco/Salesforce-Studios-Lead-Motion-Graphics-Editor-and-Generative-AI-Video-Artist-Specialist_JR309204/apply/applyManually": {
+      "id": "offer:brand:https://salesforce.wd12.myworkdayjobs.com/en-us/External_Career_Site/job/California---San-Francisco/Salesforce-Studios-Lead-Motion-Graphics-Editor-and-Generative-AI-Video-Artist-Specialist_JR309204/apply/applyManually",
+      "title": "Salesforce Studios Lead Motion Graphics Editor and ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-us/External_Career_Site/job/California---San-Francisco/Salesforce-Studios-Lead-Motion-Graphics-Editor-and-Generative-AI-Video-Artist-Specialist_JR309204/apply/applyManually",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "... Generative AI video creation platforms like Runway, Midjourney, Veo3, and similar tools to deliver visually stunning and impactful content that aligns with ...",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Salesforce-Studios-Lead-Motion-Graphics-Editor-and-Generative-AI-Video-Artist-Specialist_JR309204/apply": {
+      "id": "offer:brand:https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Salesforce-Studios-Lead-Motion-Graphics-Editor-and-Generative-AI-Video-Artist-Specialist_JR309204/apply",
+      "title": "Salesforce Studios Lead Motion Graphics Editor and ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Salesforce-Studios-Lead-Motion-Graphics-Editor-and-Generative-AI-Video-Artist-Specialist_JR309204/apply",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Start Your Application. Salesforce Studios Lead Motion Graphics Editor and Generative AI Video Artist/Specialist. Autofill with Resume · Apply Manually.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Senior-Product-Manager--GenAI-Video-Quality_R155946": {
+      "id": "offer:brand:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Senior-Product-Manager--GenAI-Video-Quality_R155946",
+      "title": "Senior Product Manager, GenAI Video Quality",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Senior-Product-Manager--GenAI-Video-Quality_R155946",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "This individual possesses a strong technical background and can work closely with researchers and engineers to develop and refine solutions using generative AI.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://justfab.wd1.myworkdayjobs.com/fabletics/job/Berlin/Graphic-Design-Team-Lead_R7536-1": {
+      "id": "offer:brand:https://justfab.wd1.myworkdayjobs.com/fabletics/job/Berlin/Graphic-Design-Team-Lead_R7536-1",
+      "title": "Graphic Design Team Lead - Careers at Fabletics",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://justfab.wd1.myworkdayjobs.com/fabletics/job/Berlin/Graphic-Design-Team-Lead_R7536-1",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Support photoshoot post-production: Assist with image editing and retouching to ensure quality and consistency. ... AI Tools such as Midjourney are a Plus.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://charleskeith.wd3.myworkdayjobs.com/zh-TW/External/job/CREATIVE-CONTENT-MANAGER_JR100948": {
+      "id": "offer:brand:https://charleskeith.wd3.myworkdayjobs.com/zh-TW/External/job/CREATIVE-CONTENT-MANAGER_JR100948",
+      "title": "creative content manager - Myworkdayjobs.com",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://charleskeith.wd3.myworkdayjobs.com/zh-TW/External/job/CREATIVE-CONTENT-MANAGER_JR100948",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "We are looking for an experienced and inspirational Creative Content professional who is passionate about creative and fashion culture. You will play a key role ...",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Manager--Creative---Sr-3D-Aesthetic---Technical-Director---Campaigns---GenAI-Lead_R-2176197": {
+      "id": "offer:brand:https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Manager--Creative---Sr-3D-Aesthetic---Technical-Director---Campaigns---GenAI-Lead_R-2176197",
+      "title": "Manager, Creative - Sr. 3D Aesthetic & Technical Director ...",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Manager--Creative---Sr-3D-Aesthetic---Technical-Director---Campaigns---GenAI-Lead_R-2176197",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "If you have a passion for fashion, beauty, and home, and experience with blending traditional methods with AI-assisted brainstorming, we invite you to redefine ...",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.ashbyhq.com/OpenSea/b4f82883-b8dd-4953-b4b8-241583cd4384": {
+      "id": "offer:brand:https://jobs.ashbyhq.com/OpenSea/b4f82883-b8dd-4953-b4b8-241583cd4384",
+      "title": "Creative Director @ OpenSea",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.ashbyhq.com/OpenSea/b4f82883-b8dd-4953-b4b8-241583cd4384",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "OpenSea is seeking a Creative Director who will guide the creative vision and execution across all touchpoints, from product design to marketing campaigns.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.ashbyhq.com/luma-ai/7c4a9ffa-401c-46f0-89c7-e5cf71fa0a6b": {
+      "id": "offer:brand:https://jobs.ashbyhq.com/luma-ai/7c4a9ffa-401c-46f0-89c7-e5cf71fa0a6b",
+      "title": "Creative Capabilities @ Luma AI - Product Manager",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.ashbyhq.com/luma-ai/7c4a9ffa-401c-46f0-89c7-e5cf71fa0a6b",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Own the roadmap for creative capabilities - search, references, version control, tracking - and translate technical prototypes into user-friendly products.",
+      "score": 45,
+      "reasons": [
+        "GenAI match",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    },
+    "offer:brand:https://jobs.ashbyhq.com/sync.so/e8d291a5-b871-4d03-8fda-e66585501d00/application": {
+      "id": "offer:brand:https://jobs.ashbyhq.com/sync.so/e8d291a5-b871-4d03-8fda-e66585501d00/application",
+      "title": "Research Scientist, Generative AI/Video",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.ashbyhq.com/sync.so/e8d291a5-b871-4d03-8fda-e66585501d00/application",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "Research Scientist, Generative AI/Video. Location: San Francisco, Remote. Employment Type: Full time. Department: Research. Compensation: $150K – $350K • 0.1% ...",
+      "score": 45,
+      "reasons": [
+        "Salary ~350k",
+        "Uses enterprise ATS"
+      ]
+    },
+    "offer:brand:https://jobs.ashbyhq.com/raspberry/ecd2df9e-f819-4949-8863-fa96034c366a": {
+      "id": "offer:brand:https://jobs.ashbyhq.com/raspberry/ecd2df9e-f819-4949-8863-fa96034c366a",
+      "title": "Senior Product Designer @ Raspberry AI",
+      "mode": "portal",
+      "tags": [
+        "web",
+        "alt",
+        "brand",
+        "prestige"
+      ],
+      "url": "https://jobs.ashbyhq.com/raspberry/ecd2df9e-f819-4949-8863-fa96034c366a",
+      "createdAt": "2025-09-23T16:49:49.549Z",
+      "summary": "We're a fast-growing Series A startup backed by a16z, Khosla, and MVP, building generative AI tools that empower fashion brands to design smarter and faster.",
+      "score": 45,
+      "reasons": [
+        "Fashion/beauty",
+        "Uses enterprise ATS",
+        "Senior/lead role"
+      ]
+    }
+  },
+  "proposals": {},
+  "accounts": {}
+}

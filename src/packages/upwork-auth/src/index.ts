@@ -1,5 +1,5 @@
-import { HttpClient } from '../../../shared/http';
-import { logger } from '../../../shared/logger';
+import { HttpClient } from '../../../shared/http.js';
+import { logger } from '../../../shared/logger.js';
 
 export interface UpworkAuthConfig {
   clientId: string;
@@ -41,8 +41,9 @@ export class UpworkAuth {
     this.accessToken = data.access_token;
     this.accessTokenExpiresAt = Date.now() + (data.expires_in * 1000);
     logger.info('Upwork access token refreshed');
-    return this.accessToken;
+    return this.accessToken as string;
   }
 }
+
 
 

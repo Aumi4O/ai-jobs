@@ -1,15 +1,15 @@
 import { LRUCache } from 'lru-cache';
 
-export interface CacheOptions<K extends string | number, V extends object> {
+export interface CacheOptions {
   max?: number;
   ttlMs?: number;
 }
 
-export class Cache<K extends string | number, V extends object> {
-  private cache: LRUCache<K, V>;
+export class Cache {
+  private cache: LRUCache<string, any>;
 
-  constructor(options: CacheOptions<K, V> = {}) {
-    this.cache = new LRUCache<K, V>({
+  constructor(options: CacheOptions = {}) {
+    this.cache = new LRUCache<string, any>({
       max: options.max ?? 1000,
       ttl: options.ttlMs ?? 24 * 60 * 60 * 1000,
       updateAgeOnGet: false,
@@ -17,15 +17,15 @@ export class Cache<K extends string | number, V extends object> {
     });
   }
 
-  get(key: K): V | undefined {
-    return this.cache.get(key);
+  get<T = unknown>(key: string): T | undefined {
+    return this.cache.get(key) as T | undefined;
   }
 
-  set(key: K, value: V): void {
+  set(key: string, value: any): void {
     this.cache.set(key, value);
   }
 
-  has(key: K): boolean {
+  has(key: string): boolean {
     return this.cache.has(key);
   }
 }
